@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T11:45-06:00",
+ "generated_at": "2026-11-29T16:54-06:00",
  "season": 2026,
  "week": 12,
  "teams": {
@@ -289,8 +289,8 @@
    "notes": [],
    "predicted_at": "2026-11-29T11:45-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 28.0,
+   "away_score": 14.0
   },
   {
    "game_id": "2026_12_BAL_HOU",
@@ -309,8 +309,8 @@
    "notes": [],
    "predicted_at": "2026-11-29T11:45-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 26.0,
+   "away_score": 23.0
   },
   {
    "game_id": "2026_12_NO_CIN",
@@ -329,8 +329,8 @@
    "notes": [],
    "predicted_at": "2026-11-29T11:45-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 19.0,
+   "away_score": 9.0
   },
   {
    "game_id": "2026_12_NYG_IND",
@@ -354,8 +354,8 @@
    ],
    "predicted_at": "2026-11-29T11:45-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 30.0,
+   "away_score": 34.0
   },
   {
    "game_id": "2026_12_NYJ_MIA",
@@ -376,8 +376,8 @@
    ],
    "predicted_at": "2026-11-29T11:45-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 12.0,
+   "away_score": 23.0
   },
   {
    "game_id": "2026_12_TEN_JAX",
@@ -396,8 +396,8 @@
    "notes": [],
    "predicted_at": "2026-11-29T11:45-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 37.0,
+   "away_score": 20.0
   },
   {
    "game_id": "2026_12_NE_LAC",
@@ -499,12 +499,12 @@
    "away_qb": "Fernando Mendoza",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": 9.65,
-   "home_win_prob": 0.7713,
+   "pred_margin": 9.64,
+   "home_win_prob": 0.7714,
    "notes": [
     "LV: starter has limited NFL history"
    ],
-   "predicted_at": "2026-11-29T11:45-06:00",
+   "predicted_at": "2026-11-29T16:54-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -522,9 +522,9 @@
    "home_qb_flags": [],
    "away_qb_flags": [],
    "pred_margin": 4.29,
-   "home_win_prob": 0.6295,
+   "home_win_prob": 0.6296,
    "notes": [],
-   "predicted_at": "2026-11-29T11:45-06:00",
+   "predicted_at": "2026-11-29T16:54-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
