@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T16:54-06:00",
+ "generated_at": "2026-11-30T20:08-06:00",
  "season": 2026,
  "week": 12,
  "teams": {
@@ -429,8 +429,8 @@
    ],
    "predicted_at": "2026-11-29T11:45-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 10.0,
+   "away_score": 35.0
   },
   {
    "game_id": "2026_12_SEA_SF",
@@ -458,8 +458,8 @@
    ],
    "predicted_at": "2026-11-29T11:45-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 20.0,
+   "away_score": 17.0
   },
   {
    "game_id": "2026_12_WAS_ARI",
@@ -484,8 +484,8 @@
    ],
    "predicted_at": "2026-11-29T11:45-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 17.0,
+   "away_score": 27.0
   },
   {
    "game_id": "2026_12_LV_CLE",
@@ -506,8 +506,8 @@
    ],
    "predicted_at": "2026-11-29T16:54-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 13.0,
+   "away_score": 16.0
   },
   {
    "game_id": "2026_12_CAR_TB",
