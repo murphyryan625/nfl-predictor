@@ -1,17 +1,15 @@
 Week,Kickoff (CT),Matchup,Pick,Win %,Spread,QBs,Notes,Result
-12,Wed 11/25 7:00 PM,GB @ LA,LA,75%,LA -8.5,Jordan Love vs Matthew Stafford,,"GB 13, LA 26 (correct)"
-12,Thu 11/26 12:00 PM,CHI @ DET,DET,62%,DET -4,Caleb Williams vs Jared Goff,,"CHI 39, DET 35 (wrong)"
-12,Thu 11/26 3:30 PM,PHI @ DAL,DAL,80%,DAL -11,Joe Milton III vs Dak Prescott,PHI: starter has limited NFL history,"PHI 39, DAL 38 (wrong)"
-12,Thu 11/26 7:20 PM,KC @ BUF,BUF,62%,BUF -4,Patrick Mahomes vs Josh Allen,,"KC 10, BUF 13 (correct)"
-12,Fri 11/27 2:00 PM,DEN @ PIT,DEN,52%,DEN -1,Bo Nix vs Mason Rudolph,PIT: QB change from last game (Aaron Rodgers); Toss-up,"DEN 5, PIT 27 (wrong)"
-12,Sun 11/29 12:00 PM,ATL @ MIN,MIN,69%,MIN -6.5,Michael Penix Jr. vs Kirk Cousins,,"ATL 14, MIN 28 (correct)"
-12,Sun 11/29 12:00 PM,BAL @ HOU,HOU,70%,HOU -7,Jacoby Brissett vs C.J. Stroud,,"BAL 23, HOU 26 (correct)"
-12,Sun 11/29 12:00 PM,NO @ CIN,CIN,81%,CIN -11.5,Tyler Shough vs Joe Burrow,,"NO 9, CIN 19 (correct)"
-12,Sun 11/29 12:00 PM,NYG @ IND,NYG,52%,NYG -0.5,J.J. McCarthy vs Anthony Richardson Sr.,IND: QB change from last game (Daniel Jones); Toss-up,"NYG 34, IND 30 (correct)"
-12,Sun 11/29 12:00 PM,NYJ @ MIA,NYJ,61%,NYJ -3.5,Geno Smith vs Kyle McCord,MIA: starter has limited NFL history,"NYJ 23, MIA 12 (correct)"
-12,Sun 11/29 12:00 PM,TEN @ JAX,JAX,84%,JAX -13,Cam Ward vs Trevor Lawrence,,"TEN 20, JAX 37 (correct)"
-12,Sun 11/29 3:05 PM,NE @ LAC,NE,54%,NE -1.5,Tommy DeVito vs DJ Uiagalelei,LAC: Justin Herbert unavailable (Out); LAC: backup QB projected to start; LAC: QB change from last game (Justin Herbert); LAC: starter has limited NFL history; NE: QB change from last game (Drake Maye); Toss-up,"NE 35, LAC 10 (correct)"
-12,Sun 11/29 3:25 PM,SEA @ SF,SF,51%,Pick'em,Sam Darnold vs Mac Jones,SF: Brock Purdy unavailable (Out); SF: backup QB projected to start; SF: QB change from last game (Brock Purdy); Toss-up,"SEA 17, SF 20 (correct)"
-12,Sun 11/29 3:25 PM,WAS @ ARI,WAS,60%,WAS -3.5,Jayden Daniels vs Josh Johnson,ARI: Carson Beck unavailable (Out); ARI: backup QB projected to start,"WAS 27, ARI 17 (correct)"
-12,Sun 11/29 7:20 PM,LV @ CLE,CLE,77%,CLE -9.5,Fernando Mendoza vs Deshaun Watson,LV: starter has limited NFL history,"LV 16, CLE 13 (wrong)"
-12,Mon 11/30 7:15 PM,CAR @ TB,TB,63%,TB -4.5,Bryce Young vs Baker Mayfield,,
+13,Thu 12/3 7:15 PM,KC @ LA,LA,63%,LA -4,Patrick Mahomes vs Matthew Stafford,,
+13,Sun 12/6 12:00 PM,CIN @ CLE,CIN,74%,CIN -8,Joe Burrow vs Shedeur Sanders,CLE: QB change from last game (Deshaun Watson),
+13,Sun 12/6 12:00 PM,DET @ ATL,DET,74%,DET -8.5,Jared Goff vs Michael Penix Jr.,,
+13,Sun 12/6 12:00 PM,GB @ NO,GB,73%,GB -8,Jordan Love vs Spencer Rattler,NO: QB change from last game (Tyler Shough),
+13,Sun 12/6 12:00 PM,JAX @ CHI,CHI,59%,CHI -3,Trevor Lawrence vs Caleb Williams,,
+13,Sun 12/6 12:00 PM,LAC @ TB,TB,70%,TB -7,Justin Herbert vs Baker Mayfield,LAC: QB change from last game (DJ Uiagalelei),
+13,Sun 12/6 12:00 PM,SF @ NYG,SF,77%,SF -9.5,Brock Purdy vs J.J. McCarthy,SF: QB change from last game (Mac Jones),
+13,Sun 12/6 12:00 PM,WAS @ TEN,WAS,64%,WAS -4.5,Jayden Daniels vs Cam Ward,,
+13,Sun 12/6 3:05 PM,MIA @ DEN,DEN,88%,DEN -15,Kyle McCord vs Bo Nix,MIA: starter has limited NFL history,
+13,Sun 12/6 3:05 PM,PHI @ ARI,PHI,57%,PHI -2.5,Joe Milton III vs Carson Beck,ARI: QB change from last game (Josh Johnson); ARI: starter has limited NFL history,
+13,Sun 12/6 3:25 PM,BUF @ NE,BUF,80%,BUF -11,Josh Allen vs Tommy DeVito,NE: QB change from last game (Drake Maye),
+13,Sun 12/6 3:25 PM,CAR @ MIN,MIN,70%,MIN -7,Bryce Young vs Kirk Cousins,,
+13,Sun 12/6 7:20 PM,HOU @ PIT,PIT,60%,PIT -3,C.J. Stroud vs Mason Rudolph,,
+13,Mon 12/7 7:15 PM,DAL @ SEA,SEA,60%,SEA -3.5,Dak Prescott vs Sam Darnold,,

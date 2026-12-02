@@ -177,4 +177,18 @@ game_id,season,week,game_type,kickoff_ct,home_team,away_team,home_qb,away_qb,hom
 2026_12_SEA_SF,2026,12,REG,2026-11-29T15:25:00-06:00,SF,SEA,Mac Jones,Sam Darnold,"[""Brock Purdy unavailable (Out)"", ""backup QB projected to start"", ""QB change from last game (Brock Purdy)""]",[],0.18,0.5055,"[""SF: Brock Purdy unavailable (Out)"", ""SF: backup QB projected to start"", ""SF: QB change from last game (Brock Purdy)"", ""Toss-up""]",2026-11-29T11:45-06:00,refresh,20.0,17.0
 2026_12_WAS_ARI,2026,12,REG,2026-11-29T15:25:00-06:00,ARI,WAS,Josh Johnson,Jayden Daniels,"[""Carson Beck unavailable (Out)"", ""backup QB projected to start""]",[],-3.35,0.3984,"[""ARI: Carson Beck unavailable (Out)"", ""ARI: backup QB projected to start""]",2026-11-29T11:45-06:00,refresh,17.0,27.0
 2026_12_LV_CLE,2026,12,REG,2026-11-29T19:20:00-06:00,CLE,LV,Deshaun Watson,Fernando Mendoza,[],[],9.64,0.7714,"[""LV: starter has limited NFL history""]",2026-11-29T16:54-06:00,refresh,13.0,16.0
-2026_12_CAR_TB,2026,12,REG,2026-11-30T19:15:00-06:00,TB,CAR,Baker Mayfield,Bryce Young,[],[],4.29,0.6296,[],2026-11-29T16:54-06:00,refresh,,
+2026_12_CAR_TB,2026,12,REG,2026-11-30T19:15:00-06:00,TB,CAR,Baker Mayfield,Bryce Young,[],[],4.29,0.6296,[],2026-11-29T16:54-06:00,refresh,20.0,38.0
+2026_13_KC_LA,2026,13,REG,2026-12-03T19:15:00-06:00,LA,KC,Matthew Stafford,Patrick Mahomes,[],[],4.17,0.6262,[],2026-12-02T01:59-06:00,full,,
+2026_13_CIN_CLE,2026,13,REG,2026-12-06T12:00:00-06:00,CLE,CIN,Shedeur Sanders,Joe Burrow,"[""QB change from last game (Deshaun Watson)""]",[],-8.21,0.2634,"[""CLE: QB change from last game (Deshaun Watson)""]",2026-12-02T01:59-06:00,full,,
+2026_13_DET_ATL,2026,13,REG,2026-12-06T12:00:00-06:00,ATL,DET,Michael Penix Jr.,Jared Goff,[],[],-8.38,0.2592,[],2026-12-02T01:59-06:00,full,,
+2026_13_GB_NO,2026,13,REG,2026-12-06T12:00:00-06:00,NO,GB,Spencer Rattler,Jordan Love,"[""QB change from last game (Tyler Shough)""]",[],-8.14,0.2653,"[""NO: QB change from last game (Tyler Shough)""]",2026-12-02T01:59-06:00,full,,
+2026_13_JAX_CHI,2026,13,REG,2026-12-06T12:00:00-06:00,CHI,JAX,Caleb Williams,Trevor Lawrence,[],[],2.87,0.5876,[],2026-12-02T01:59-06:00,full,,
+2026_13_LAC_TB,2026,13,REG,2026-12-06T12:00:00-06:00,TB,LAC,Baker Mayfield,Justin Herbert,[],"[""QB change from last game (DJ Uiagalelei)""]",6.97,0.7043,"[""LAC: QB change from last game (DJ Uiagalelei)""]",2026-12-02T01:59-06:00,full,,
+2026_13_SF_NYG,2026,13,REG,2026-12-06T12:00:00-06:00,NYG,SF,J.J. McCarthy,Brock Purdy,[],"[""QB change from last game (Mac Jones)""]",-9.38,0.2348,"[""SF: QB change from last game (Mac Jones)""]",2026-12-02T01:59-06:00,full,,
+2026_13_WAS_TEN,2026,13,REG,2026-12-06T12:00:00-06:00,TEN,WAS,Cam Ward,Jayden Daniels,[],[],-4.56,0.3625,[],2026-12-02T01:59-06:00,full,,
+2026_13_MIA_DEN,2026,13,REG,2026-12-06T15:05:00-06:00,DEN,MIA,Bo Nix,Kyle McCord,[],[],15.12,0.878,"[""MIA: starter has limited NFL history""]",2026-12-02T01:59-06:00,full,,
+2026_13_PHI_ARI,2026,13,REG,2026-12-06T15:05:00-06:00,ARI,PHI,Carson Beck,Joe Milton III,"[""QB change from last game (Josh Johnson)""]",[],-2.38,0.4271,"[""ARI: QB change from last game (Josh Johnson)"", ""ARI: starter has limited NFL history""]",2026-12-02T01:59-06:00,full,,
+2026_13_BUF_NE,2026,13,REG,2026-12-06T15:25:00-06:00,NE,BUF,Tommy DeVito,Josh Allen,"[""QB change from last game (Drake Maye)""]",[],-10.81,0.2024,"[""NE: QB change from last game (Drake Maye)""]",2026-12-02T01:59-06:00,full,,
+2026_13_CAR_MIN,2026,13,REG,2026-12-06T15:25:00-06:00,MIN,CAR,Kirk Cousins,Bryce Young,[],[],6.83,0.7006,[],2026-12-02T01:59-06:00,full,,
+2026_13_HOU_PIT,2026,13,REG,2026-12-06T19:20:00-06:00,PIT,HOU,Mason Rudolph,C.J. Stroud,[],[],3.2,0.5973,[],2026-12-02T01:59-06:00,full,,
+2026_13_DAL_SEA,2026,13,REG,2026-12-07T19:15:00-06:00,SEA,DAL,Sam Darnold,Dak Prescott,[],[],3.3,0.6003,[],2026-12-02T01:59-06:00,full,,
