@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-02T01:59-06:00",
+ "generated_at": "2026-12-04T02:00-06:00",
  "summary": {
   "all": {
-   "games": 179,
+   "games": 180,
    "wins": 123,
-   "losses": 55,
-   "brier": 0.2079,
-   "spread_mae": 9.47
+   "losses": 56,
+   "brier": 0.2089,
+   "spread_mae": 9.48
   },
   "live_only": {
-   "games": 60,
+   "games": 61,
    "wins": 44,
-   "losses": 16,
-   "brier": 0.1865,
-   "spread_mae": 9.13
+   "losses": 17,
+   "brier": 0.1899,
+   "spread_mae": 9.17
   }
  },
  "weekly": [
@@ -148,9 +148,46 @@
    "spread_mae": 8.97,
    "running_brier": 0.2079,
    "live": true
+  },
+  {
+   "season": 2026,
+   "week": 13,
+   "games": 1,
+   "wins": 0,
+   "losses": 1,
+   "brier": 0.3921,
+   "spread_mae": 11.17,
+   "running_brier": 0.2089,
+   "live": true
   }
  ],
  "games": [
+  {
+   "game_id": "2026_13_KC_LA",
+   "season": 2026,
+   "week": 13,
+   "game_type": "REG",
+   "kickoff_ct": "2026-12-03T19:15:00-06:00",
+   "home_team": "LA",
+   "away_team": "KC",
+   "home_qb": "Matthew Stafford",
+   "away_qb": "Patrick Mahomes",
+   "home_qb_flags": [],
+   "away_qb_flags": [],
+   "pred_margin": 4.17,
+   "home_win_prob": 0.6262,
+   "notes": [],
+   "predicted_at": "2026-12-02T01:59-06:00",
+   "run": "full",
+   "home_score": 10.0,
+   "away_score": 17.0,
+   "margin": -7.0,
+   "pick": "LA",
+   "pick_prob": 0.6262,
+   "correct": 0.0,
+   "spread_error": 11.17,
+   "brier": 0.39212643999999997
+  },
   {
    "game_id": "2026_12_GB_LA",
    "season": 2026,
