@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T02:00-06:00",
+ "generated_at": "2026-12-05T05:53-06:00",
  "season": 2026,
  "week": 13,
  "teams": {
@@ -198,13 +198,16 @@
    "home_qb_flags": [
     "QB change from last game (Deshaun Watson)"
    ],
-   "away_qb_flags": [],
+   "away_qb_flags": [
+    "Joe Burrow questionable"
+   ],
    "pred_margin": -8.22,
    "home_win_prob": 0.2633,
    "notes": [
-    "CLE: QB change from last game (Deshaun Watson)"
+    "CLE: QB change from last game (Deshaun Watson)",
+    "CIN: Joe Burrow questionable"
    ],
-   "predicted_at": "2026-12-04T02:00-06:00",
+   "predicted_at": "2026-12-05T05:53-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -219,12 +222,16 @@
    "away_team": "DET",
    "home_qb": "Michael Penix Jr.",
    "away_qb": "Jared Goff",
-   "home_qb_flags": [],
+   "home_qb_flags": [
+    "Michael Penix Jr. questionable"
+   ],
    "away_qb_flags": [],
    "pred_margin": -8.36,
    "home_win_prob": 0.2596,
-   "notes": [],
-   "predicted_at": "2026-12-04T02:00-06:00",
+   "notes": [
+    "ATL: Michael Penix Jr. questionable"
+   ],
+   "predicted_at": "2026-12-05T05:53-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -237,14 +244,22 @@
    "kickoff_ct": "2026-12-06T12:00:00-06:00",
    "home_team": "NO",
    "away_team": "GB",
-   "home_qb": "Tyler Shough",
+   "home_qb": "Spencer Rattler",
    "away_qb": "Jordan Love",
-   "home_qb_flags": [],
+   "home_qb_flags": [
+    "Tyler Shough unavailable (Out)",
+    "backup QB projected to start",
+    "QB change from last game (Tyler Shough)"
+   ],
    "away_qb_flags": [],
-   "pred_margin": -4.95,
-   "home_win_prob": 0.3514,
-   "notes": [],
-   "predicted_at": "2026-12-04T02:00-06:00",
+   "pred_margin": -8.13,
+   "home_win_prob": 0.2653,
+   "notes": [
+    "NO: Tyler Shough unavailable (Out)",
+    "NO: backup QB projected to start",
+    "NO: QB change from last game (Tyler Shough)"
+   ],
+   "predicted_at": "2026-12-05T05:53-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -264,7 +279,7 @@
    "pred_margin": 2.85,
    "home_win_prob": 0.5869,
    "notes": [],
-   "predicted_at": "2026-12-04T02:00-06:00",
+   "predicted_at": "2026-12-05T05:53-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -281,14 +296,16 @@
    "away_qb": "Justin Herbert",
    "home_qb_flags": [],
    "away_qb_flags": [
+    "Justin Herbert questionable",
     "QB change from last game (DJ Uiagalelei)"
    ],
    "pred_margin": 6.95,
    "home_win_prob": 0.7039,
    "notes": [
+    "LAC: Justin Herbert questionable",
     "LAC: QB change from last game (DJ Uiagalelei)"
    ],
-   "predicted_at": "2026-12-04T02:00-06:00",
+   "predicted_at": "2026-12-05T05:53-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -312,7 +329,7 @@
    "notes": [
     "SF: QB change from last game (Mac Jones)"
    ],
-   "predicted_at": "2026-12-04T02:00-06:00",
+   "predicted_at": "2026-12-05T05:53-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -332,7 +349,7 @@
    "pred_margin": -4.57,
    "home_win_prob": 0.3622,
    "notes": [],
-   "predicted_at": "2026-12-04T02:00-06:00",
+   "predicted_at": "2026-12-05T05:53-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -354,7 +371,7 @@
    "notes": [
     "MIA: starter has limited NFL history"
    ],
-   "predicted_at": "2026-12-04T02:00-06:00",
+   "predicted_at": "2026-12-05T05:53-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -367,19 +384,24 @@
    "kickoff_ct": "2026-12-06T15:05:00-06:00",
    "home_team": "ARI",
    "away_team": "PHI",
-   "home_qb": "Carson Beck",
+   "home_qb": "Kedon Slovis",
    "away_qb": "Joe Milton III",
    "home_qb_flags": [
+    "Carson Beck unavailable (Out)",
+    "backup QB projected to start",
     "QB change from last game (Josh Johnson)"
    ],
    "away_qb_flags": [],
-   "pred_margin": -2.4,
-   "home_win_prob": 0.4267,
+   "pred_margin": -0.97,
+   "home_win_prob": 0.4703,
    "notes": [
+    "ARI: Carson Beck unavailable (Out)",
+    "ARI: backup QB projected to start",
     "ARI: QB change from last game (Josh Johnson)",
-    "ARI: starter has limited NFL history"
+    "ARI: starter has limited NFL history",
+    "Toss-up"
    ],
-   "predicted_at": "2026-12-04T02:00-06:00",
+   "predicted_at": "2026-12-05T05:53-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -403,7 +425,7 @@
    "notes": [
     "NE: QB change from last game (Drake Maye)"
    ],
-   "predicted_at": "2026-12-04T02:00-06:00",
+   "predicted_at": "2026-12-05T05:53-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -423,7 +445,7 @@
    "pred_margin": 6.81,
    "home_win_prob": 0.7001,
    "notes": [],
-   "predicted_at": "2026-12-04T02:00-06:00",
+   "predicted_at": "2026-12-05T05:53-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -443,7 +465,7 @@
    "pred_margin": 3.18,
    "home_win_prob": 0.5969,
    "notes": [],
-   "predicted_at": "2026-12-04T02:00-06:00",
+   "predicted_at": "2026-12-05T05:53-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -463,7 +485,7 @@
    "pred_margin": 3.29,
    "home_win_prob": 0.6002,
    "notes": [],
-   "predicted_at": "2026-12-04T02:00-06:00",
+   "predicted_at": "2026-12-05T05:53-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
