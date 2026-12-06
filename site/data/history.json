@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-06T11:50-06:00",
+ "generated_at": "2026-12-06T16:57-06:00",
  "summary": {
   "all": {
-   "games": 180,
-   "wins": 123,
-   "losses": 56,
-   "brier": 0.2089,
-   "spread_mae": 9.48
+   "games": 187,
+   "wins": 128,
+   "losses": 58,
+   "brier": 0.2086,
+   "spread_mae": 9.44
   },
   "live_only": {
-   "games": 61,
-   "wins": 44,
-   "losses": 17,
-   "brier": 0.1899,
-   "spread_mae": 9.17
+   "games": 68,
+   "wins": 49,
+   "losses": 19,
+   "brier": 0.1909,
+   "spread_mae": 9.09
   }
  },
  "weekly": [
@@ -152,12 +152,12 @@
   {
    "season": 2026,
    "week": 13,
-   "games": 1,
-   "wins": 0,
-   "losses": 1,
-   "brier": 0.3921,
-   "spread_mae": 11.17,
-   "running_brier": 0.2089,
+   "games": 8,
+   "wins": 5,
+   "losses": 3,
+   "brier": 0.2241,
+   "spread_mae": 8.75,
+   "running_brier": 0.2086,
    "live": true
   }
  ],
@@ -187,6 +187,217 @@
    "correct": 0.0,
    "spread_error": 11.17,
    "brier": 0.39212643999999997
+  },
+  {
+   "game_id": "2026_13_CIN_CLE",
+   "season": 2026,
+   "week": 13,
+   "game_type": "REG",
+   "kickoff_ct": "2026-12-06T12:00:00-06:00",
+   "home_team": "CLE",
+   "away_team": "CIN",
+   "home_qb": "Shedeur Sanders",
+   "away_qb": "Joe Burrow",
+   "home_qb_flags": [
+    "QB change from last game (Deshaun Watson)"
+   ],
+   "away_qb_flags": [
+    "Joe Burrow questionable"
+   ],
+   "pred_margin": -8.22,
+   "home_win_prob": 0.2633,
+   "notes": [
+    "CLE: QB change from last game (Deshaun Watson)",
+    "CIN: Joe Burrow questionable"
+   ],
+   "predicted_at": "2026-12-06T11:50-06:00",
+   "run": "refresh",
+   "home_score": 27.0,
+   "away_score": 10.0,
+   "margin": 17.0,
+   "pick": "CIN",
+   "pick_prob": 0.7367,
+   "correct": 0.0,
+   "spread_error": 25.22,
+   "brier": 0.5427268900000001
+  },
+  {
+   "game_id": "2026_13_DET_ATL",
+   "season": 2026,
+   "week": 13,
+   "game_type": "REG",
+   "kickoff_ct": "2026-12-06T12:00:00-06:00",
+   "home_team": "ATL",
+   "away_team": "DET",
+   "home_qb": "Michael Penix Jr.",
+   "away_qb": "Jared Goff",
+   "home_qb_flags": [
+    "Michael Penix Jr. questionable"
+   ],
+   "away_qb_flags": [],
+   "pred_margin": -8.36,
+   "home_win_prob": 0.2596,
+   "notes": [
+    "ATL: Michael Penix Jr. questionable"
+   ],
+   "predicted_at": "2026-12-06T11:50-06:00",
+   "run": "refresh",
+   "home_score": 12.0,
+   "away_score": 20.0,
+   "margin": -8.0,
+   "pick": "DET",
+   "pick_prob": 0.7404,
+   "correct": 1.0,
+   "spread_error": 0.35999999999999943,
+   "brier": 0.06739215999999999
+  },
+  {
+   "game_id": "2026_13_GB_NO",
+   "season": 2026,
+   "week": 13,
+   "game_type": "REG",
+   "kickoff_ct": "2026-12-06T12:00:00-06:00",
+   "home_team": "NO",
+   "away_team": "GB",
+   "home_qb": "Spencer Rattler",
+   "away_qb": "Jordan Love",
+   "home_qb_flags": [
+    "Tyler Shough unavailable (Out)",
+    "backup QB projected to start",
+    "QB change from last game (Tyler Shough)"
+   ],
+   "away_qb_flags": [],
+   "pred_margin": -8.13,
+   "home_win_prob": 0.2653,
+   "notes": [
+    "NO: Tyler Shough unavailable (Out)",
+    "NO: backup QB projected to start",
+    "NO: QB change from last game (Tyler Shough)"
+   ],
+   "predicted_at": "2026-12-06T11:50-06:00",
+   "run": "refresh",
+   "home_score": 20.0,
+   "away_score": 33.0,
+   "margin": -13.0,
+   "pick": "GB",
+   "pick_prob": 0.7347,
+   "correct": 1.0,
+   "spread_error": 4.869999999999999,
+   "brier": 0.07038409
+  },
+  {
+   "game_id": "2026_13_JAX_CHI",
+   "season": 2026,
+   "week": 13,
+   "game_type": "REG",
+   "kickoff_ct": "2026-12-06T12:00:00-06:00",
+   "home_team": "CHI",
+   "away_team": "JAX",
+   "home_qb": "Caleb Williams",
+   "away_qb": "Trevor Lawrence",
+   "home_qb_flags": [],
+   "away_qb_flags": [],
+   "pred_margin": 2.85,
+   "home_win_prob": 0.5869,
+   "notes": [],
+   "predicted_at": "2026-12-06T11:50-06:00",
+   "run": "refresh",
+   "home_score": 27.0,
+   "away_score": 9.0,
+   "margin": 18.0,
+   "pick": "CHI",
+   "pick_prob": 0.5869,
+   "correct": 1.0,
+   "spread_error": 15.15,
+   "brier": 0.17065161
+  },
+  {
+   "game_id": "2026_13_LAC_TB",
+   "season": 2026,
+   "week": 13,
+   "game_type": "REG",
+   "kickoff_ct": "2026-12-06T12:00:00-06:00",
+   "home_team": "TB",
+   "away_team": "LAC",
+   "home_qb": "Baker Mayfield",
+   "away_qb": "Justin Herbert",
+   "home_qb_flags": [],
+   "away_qb_flags": [
+    "Justin Herbert questionable",
+    "QB change from last game (DJ Uiagalelei)"
+   ],
+   "pred_margin": 6.95,
+   "home_win_prob": 0.7039,
+   "notes": [
+    "LAC: Justin Herbert questionable",
+    "LAC: QB change from last game (DJ Uiagalelei)"
+   ],
+   "predicted_at": "2026-12-06T11:50-06:00",
+   "run": "refresh",
+   "home_score": 20.0,
+   "away_score": 12.0,
+   "margin": 8.0,
+   "pick": "TB",
+   "pick_prob": 0.7039,
+   "correct": 1.0,
+   "spread_error": 1.0499999999999998,
+   "brier": 0.08767521000000002
+  },
+  {
+   "game_id": "2026_13_SF_NYG",
+   "season": 2026,
+   "week": 13,
+   "game_type": "REG",
+   "kickoff_ct": "2026-12-06T12:00:00-06:00",
+   "home_team": "NYG",
+   "away_team": "SF",
+   "home_qb": "J.J. McCarthy",
+   "away_qb": "Brock Purdy",
+   "home_qb_flags": [],
+   "away_qb_flags": [
+    "QB change from last game (Mac Jones)"
+   ],
+   "pred_margin": -9.39,
+   "home_win_prob": 0.2347,
+   "notes": [
+    "SF: QB change from last game (Mac Jones)"
+   ],
+   "predicted_at": "2026-12-06T11:50-06:00",
+   "run": "refresh",
+   "home_score": 23.0,
+   "away_score": 33.0,
+   "margin": -10.0,
+   "pick": "SF",
+   "pick_prob": 0.7653,
+   "correct": 1.0,
+   "spread_error": 0.6099999999999994,
+   "brier": 0.055084089999999995
+  },
+  {
+   "game_id": "2026_13_WAS_TEN",
+   "season": 2026,
+   "week": 13,
+   "game_type": "REG",
+   "kickoff_ct": "2026-12-06T12:00:00-06:00",
+   "home_team": "TEN",
+   "away_team": "WAS",
+   "home_qb": "Cam Ward",
+   "away_qb": "Jayden Daniels",
+   "home_qb_flags": [],
+   "away_qb_flags": [],
+   "pred_margin": -4.57,
+   "home_win_prob": 0.3622,
+   "notes": [],
+   "predicted_at": "2026-12-06T11:50-06:00",
+   "run": "refresh",
+   "home_score": 27.0,
+   "away_score": 20.0,
+   "margin": 7.0,
+   "pick": "WAS",
+   "pick_prob": 0.6377999999999999,
+   "correct": 0.0,
+   "spread_error": 11.57,
+   "brier": 0.4067888399999999
   },
   {
    "game_id": "2026_12_GB_LA",

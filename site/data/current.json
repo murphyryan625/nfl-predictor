@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T11:50-06:00",
+ "generated_at": "2026-12-06T16:57-06:00",
  "season": 2026,
  "week": 13,
  "teams": {
@@ -209,8 +209,8 @@
    ],
    "predicted_at": "2026-12-06T11:50-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 27.0,
+   "away_score": 10.0
   },
   {
    "game_id": "2026_13_DET_ATL",
@@ -233,8 +233,8 @@
    ],
    "predicted_at": "2026-12-06T11:50-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 12.0,
+   "away_score": 20.0
   },
   {
    "game_id": "2026_13_GB_NO",
@@ -261,8 +261,8 @@
    ],
    "predicted_at": "2026-12-06T11:50-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 20.0,
+   "away_score": 33.0
   },
   {
    "game_id": "2026_13_JAX_CHI",
@@ -281,8 +281,8 @@
    "notes": [],
    "predicted_at": "2026-12-06T11:50-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 27.0,
+   "away_score": 9.0
   },
   {
    "game_id": "2026_13_LAC_TB",
@@ -307,8 +307,8 @@
    ],
    "predicted_at": "2026-12-06T11:50-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 20.0,
+   "away_score": 12.0
   },
   {
    "game_id": "2026_13_SF_NYG",
@@ -331,8 +331,8 @@
    ],
    "predicted_at": "2026-12-06T11:50-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 23.0,
+   "away_score": 33.0
   },
   {
    "game_id": "2026_13_WAS_TEN",
@@ -351,8 +351,8 @@
    "notes": [],
    "predicted_at": "2026-12-06T11:50-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 27.0,
+   "away_score": 20.0
   },
   {
    "game_id": "2026_13_MIA_DEN",
@@ -462,10 +462,10 @@
    "away_qb": "C.J. Stroud",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": 3.18,
-   "home_win_prob": 0.5969,
+   "pred_margin": 3.25,
+   "home_win_prob": 0.5988,
    "notes": [],
-   "predicted_at": "2026-12-06T11:50-06:00",
+   "predicted_at": "2026-12-06T16:57-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -482,10 +482,10 @@
    "away_qb": "Dak Prescott",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": 3.29,
-   "home_win_prob": 0.6002,
+   "pred_margin": 3.28,
+   "home_win_prob": 0.5997,
    "notes": [],
-   "predicted_at": "2026-12-06T11:50-06:00",
+   "predicted_at": "2026-12-06T16:57-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
