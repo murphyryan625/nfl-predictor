@@ -191,4 +191,19 @@ game_id,season,week,game_type,kickoff_ct,home_team,away_team,home_qb,away_qb,hom
 2026_13_BUF_NE,2026,13,REG,2026-12-06T15:25:00-06:00,NE,BUF,Tommy DeVito,Josh Allen,"[""QB change from last game (Drake Maye)""]",[],-10.81,0.2024,"[""NE: QB change from last game (Drake Maye)""]",2026-12-06T11:50-06:00,refresh,26.0,24.0
 2026_13_CAR_MIN,2026,13,REG,2026-12-06T15:25:00-06:00,MIN,CAR,Kirk Cousins,Bryce Young,[],[],6.81,0.7001,[],2026-12-06T11:50-06:00,refresh,30.0,17.0
 2026_13_HOU_PIT,2026,13,REG,2026-12-06T19:20:00-06:00,PIT,HOU,Mason Rudolph,C.J. Stroud,[],[],3.25,0.5988,[],2026-12-06T16:57-06:00,refresh,13.0,10.0
-2026_13_DAL_SEA,2026,13,REG,2026-12-07T19:15:00-06:00,SEA,DAL,Sam Darnold,Dak Prescott,[],[],3.28,0.5997,[],2026-12-06T16:57-06:00,refresh,,
+2026_13_DAL_SEA,2026,13,REG,2026-12-07T19:15:00-06:00,SEA,DAL,Sam Darnold,Dak Prescott,[],[],3.28,0.5997,[],2026-12-06T16:57-06:00,refresh,36.0,10.0
+2026_14_MIN_NE,2026,14,REG,2026-12-10T19:15:00-06:00,NE,MIN,Tommy DeVito,Kirk Cousins,[],[],-4.82,0.355,[],2026-12-08T15:57-06:00,full,,
+2026_14_ATL_CLE,2026,14,REG,2026-12-13T12:00:00-06:00,CLE,ATL,Shedeur Sanders,Michael Penix Jr.,[],[],2.75,0.5838,[],2026-12-08T15:57-06:00,full,,
+2026_14_CHI_MIA,2026,14,REG,2026-12-13T12:00:00-06:00,MIA,CHI,Kyle McCord,Caleb Williams,[],[],-15.02,0.1234,"[""MIA: starter has limited NFL history""]",2026-12-08T15:57-06:00,full,,
+2026_14_DEN_NYJ,2026,14,REG,2026-12-13T12:00:00-06:00,NYJ,DEN,Geno Smith,Bo Nix,[],[],-3.34,0.3983,[],2026-12-08T15:57-06:00,full,,
+2026_14_HOU_WAS,2026,14,REG,2026-12-13T12:00:00-06:00,WAS,HOU,Jayden Daniels,C.J. Stroud,[],[],-0.36,0.489,"[""Toss-up""]",2026-12-08T15:57-06:00,full,,
+2026_14_IND_PHI,2026,14,REG,2026-12-13T12:00:00-06:00,PHI,IND,Joe Milton III,Anthony Richardson Sr.,[],[],1.33,0.5408,"[""Toss-up""]",2026-12-08T15:57-06:00,full,,
+2026_14_KC_CIN,2026,14,REG,2026-12-13T12:00:00-06:00,CIN,KC,Joe Burrow,Patrick Mahomes,[],[],-2.03,0.4378,[],2026-12-08T15:57-06:00,full,,
+2026_14_NO_CAR,2026,14,REG,2026-12-13T12:00:00-06:00,CAR,NO,Bryce Young,Spencer Rattler,[],"[""Tyler Shough unavailable (INA)"", ""backup QB projected to start""]",8.7,0.7489,"[""NO: Tyler Shough unavailable (INA)"", ""NO: backup QB projected to start""]",2026-12-08T15:57-06:00,full,,
+2026_14_TB_BAL,2026,14,REG,2026-12-13T12:00:00-06:00,BAL,TB,Jacoby Brissett,Baker Mayfield,[],[],0.95,0.5292,"[""Toss-up""]",2026-12-08T15:57-06:00,full,,
+2026_14_TEN_DET,2026,14,REG,2026-12-13T12:00:00-06:00,DET,TEN,Jared Goff,Cam Ward,[],[],13.84,0.8571,[],2026-12-08T15:57-06:00,full,,
+2026_14_LAC_LV,2026,14,REG,2026-12-13T15:05:00-06:00,LV,LAC,Fernando Mendoza,Justin Herbert,[],[],2.84,0.5868,"[""LV: starter has limited NFL history""]",2026-12-08T15:57-06:00,full,,
+2026_14_LA_SF,2026,14,REG,2026-12-13T15:25:00-06:00,SF,LA,Brock Purdy,Matthew Stafford,[],[],4.3,0.6298,[],2026-12-08T15:57-06:00,full,,
+2026_14_NYG_SEA,2026,14,REG,2026-12-13T15:25:00-06:00,SEA,NYG,Sam Darnold,J.J. McCarthy,[],[],8.53,0.7447,[],2026-12-08T15:57-06:00,full,,
+2026_14_BUF_GB,2026,14,REG,2026-12-13T19:20:00-06:00,GB,BUF,Jordan Love,Josh Allen,[],[],-5.08,0.3475,[],2026-12-08T15:57-06:00,full,,
+2026_14_PIT_JAX,2026,14,REG,2026-12-14T19:15:00-06:00,JAX,PIT,Trevor Lawrence,Mason Rudolph,[],[],4.67,0.6406,[],2026-12-08T15:57-06:00,full,,

@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-07T20:02-06:00",
+ "generated_at": "2026-12-08T15:57-06:00",
  "summary": {
   "all": {
-   "games": 192,
-   "wins": 131,
+   "games": 193,
+   "wins": 132,
    "losses": 60,
-   "brier": 0.2093,
-   "spread_mae": 9.39
+   "brier": 0.209,
+   "spread_mae": 9.46
   },
   "live_only": {
-   "games": 73,
-   "wins": 52,
+   "games": 74,
+   "wins": 53,
    "losses": 21,
-   "brier": 0.1941,
-   "spread_mae": 8.97
+   "brier": 0.1936,
+   "spread_mae": 9.16
   }
  },
  "weekly": [
@@ -152,12 +152,12 @@
   {
    "season": 2026,
    "week": 13,
-   "games": 13,
-   "wins": 8,
+   "games": 14,
+   "wins": 9,
    "losses": 5,
-   "brier": 0.2289,
-   "spread_mae": 8.24,
-   "running_brier": 0.2093,
+   "brier": 0.224,
+   "spread_mae": 9.28,
+   "running_brier": 0.209,
    "live": true
   }
  ],
@@ -544,6 +544,32 @@
    "correct": 1.0,
    "spread_error": 0.25,
    "brier": 0.16096144
+  },
+  {
+   "game_id": "2026_13_DAL_SEA",
+   "season": 2026,
+   "week": 13,
+   "game_type": "REG",
+   "kickoff_ct": "2026-12-07T19:15:00-06:00",
+   "home_team": "SEA",
+   "away_team": "DAL",
+   "home_qb": "Sam Darnold",
+   "away_qb": "Dak Prescott",
+   "home_qb_flags": [],
+   "away_qb_flags": [],
+   "pred_margin": 3.28,
+   "home_win_prob": 0.5997,
+   "notes": [],
+   "predicted_at": "2026-12-06T16:57-06:00",
+   "run": "refresh",
+   "home_score": 36.0,
+   "away_score": 10.0,
+   "margin": 26.0,
+   "pick": "SEA",
+   "pick_prob": 0.5997,
+   "correct": 1.0,
+   "spread_error": 22.72,
+   "brier": 0.16024009
   },
   {
    "game_id": "2026_12_GB_LA",
