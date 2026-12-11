@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:57-06:00",
+ "generated_at": "2026-12-10T23:57-06:00",
  "season": 2026,
  "week": 14,
  "teams": {
@@ -182,8 +182,8 @@
    "notes": [],
    "predicted_at": "2026-12-08T15:57-06:00",
    "run": "full",
-   "home_score": null,
-   "away_score": null
+   "home_score": 9.0,
+   "away_score": 10.0
   },
   {
    "game_id": "2026_14_ATL_CLE",
@@ -194,14 +194,18 @@
    "home_team": "CLE",
    "away_team": "ATL",
    "home_qb": "Shedeur Sanders",
-   "away_qb": "Michael Penix Jr.",
+   "away_qb": "Andy Dalton",
    "home_qb_flags": [],
-   "away_qb_flags": [],
-   "pred_margin": 2.75,
-   "home_win_prob": 0.5838,
-   "notes": [],
-   "predicted_at": "2026-12-08T15:57-06:00",
-   "run": "full",
+   "away_qb_flags": [
+    "QB change from last game (Michael Penix Jr.)"
+   ],
+   "pred_margin": 3.16,
+   "home_win_prob": 0.5963,
+   "notes": [
+    "ATL: QB change from last game (Michael Penix Jr.)"
+   ],
+   "predicted_at": "2026-12-10T23:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -217,13 +221,13 @@
    "away_qb": "Caleb Williams",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": -15.02,
-   "home_win_prob": 0.1234,
+   "pred_margin": -15.01,
+   "home_win_prob": 0.1236,
    "notes": [
     "MIA: starter has limited NFL history"
    ],
-   "predicted_at": "2026-12-08T15:57-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-10T23:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -240,10 +244,10 @@
    "home_qb_flags": [],
    "away_qb_flags": [],
    "pred_margin": -3.34,
-   "home_win_prob": 0.3983,
+   "home_win_prob": 0.3984,
    "notes": [],
-   "predicted_at": "2026-12-08T15:57-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-10T23:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -264,8 +268,8 @@
    "notes": [
     "Toss-up"
    ],
-   "predicted_at": "2026-12-08T15:57-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-10T23:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -282,12 +286,12 @@
    "home_qb_flags": [],
    "away_qb_flags": [],
    "pred_margin": 1.33,
-   "home_win_prob": 0.5408,
+   "home_win_prob": 0.541,
    "notes": [
     "Toss-up"
    ],
-   "predicted_at": "2026-12-08T15:57-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-10T23:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -303,11 +307,11 @@
    "away_qb": "Patrick Mahomes",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": -2.03,
-   "home_win_prob": 0.4378,
+   "pred_margin": -2.02,
+   "home_win_prob": 0.438,
    "notes": [],
-   "predicted_at": "2026-12-08T15:57-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-10T23:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -320,20 +324,18 @@
    "home_team": "CAR",
    "away_team": "NO",
    "home_qb": "Bryce Young",
-   "away_qb": "Spencer Rattler",
+   "away_qb": "Tyler Shough",
    "home_qb_flags": [],
    "away_qb_flags": [
-    "Tyler Shough unavailable (INA)",
-    "backup QB projected to start"
+    "QB change from last game (Spencer Rattler)"
    ],
-   "pred_margin": 8.7,
-   "home_win_prob": 0.7489,
+   "pred_margin": 5.68,
+   "home_win_prob": 0.6693,
    "notes": [
-    "NO: Tyler Shough unavailable (INA)",
-    "NO: backup QB projected to start"
+    "NO: QB change from last game (Spencer Rattler)"
    ],
-   "predicted_at": "2026-12-08T15:57-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-10T23:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -349,13 +351,13 @@
    "away_qb": "Baker Mayfield",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": 0.95,
-   "home_win_prob": 0.5292,
+   "pred_margin": 0.96,
+   "home_win_prob": 0.5295,
    "notes": [
     "Toss-up"
    ],
-   "predicted_at": "2026-12-08T15:57-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-10T23:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -374,8 +376,8 @@
    "pred_margin": 13.84,
    "home_win_prob": 0.8571,
    "notes": [],
-   "predicted_at": "2026-12-08T15:57-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-10T23:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -391,13 +393,13 @@
    "away_qb": "Justin Herbert",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": 2.84,
-   "home_win_prob": 0.5868,
+   "pred_margin": 2.86,
+   "home_win_prob": 0.5872,
    "notes": [
     "LV: starter has limited NFL history"
    ],
-   "predicted_at": "2026-12-08T15:57-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-10T23:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -414,10 +416,10 @@
    "home_qb_flags": [],
    "away_qb_flags": [],
    "pred_margin": 4.3,
-   "home_win_prob": 0.6298,
+   "home_win_prob": 0.6299,
    "notes": [],
-   "predicted_at": "2026-12-08T15:57-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-10T23:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -436,8 +438,8 @@
    "pred_margin": 8.53,
    "home_win_prob": 0.7447,
    "notes": [],
-   "predicted_at": "2026-12-08T15:57-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-10T23:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -454,10 +456,10 @@
    "home_qb_flags": [],
    "away_qb_flags": [],
    "pred_margin": -5.08,
-   "home_win_prob": 0.3475,
+   "home_win_prob": 0.3476,
    "notes": [],
-   "predicted_at": "2026-12-08T15:57-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-10T23:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -473,11 +475,11 @@
    "away_qb": "Mason Rudolph",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": 4.67,
-   "home_win_prob": 0.6406,
+   "pred_margin": 4.68,
+   "home_win_prob": 0.6408,
    "notes": [],
-   "predicted_at": "2026-12-08T15:57-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-10T23:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   }
