@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:57-06:00",
+ "generated_at": "2026-12-12T12:04-06:00",
  "season": 2026,
  "week": 14,
  "teams": {
@@ -204,7 +204,7 @@
    "notes": [
     "ATL: QB change from last game (Michael Penix Jr.)"
    ],
-   "predicted_at": "2026-12-10T23:57-06:00",
+   "predicted_at": "2026-12-12T12:04-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -226,7 +226,7 @@
    "notes": [
     "MIA: starter has limited NFL history"
    ],
-   "predicted_at": "2026-12-10T23:57-06:00",
+   "predicted_at": "2026-12-12T12:04-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -246,7 +246,7 @@
    "pred_margin": -3.34,
    "home_win_prob": 0.3984,
    "notes": [],
-   "predicted_at": "2026-12-10T23:57-06:00",
+   "predicted_at": "2026-12-12T12:04-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -268,7 +268,7 @@
    "notes": [
     "Toss-up"
    ],
-   "predicted_at": "2026-12-10T23:57-06:00",
+   "predicted_at": "2026-12-12T12:04-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -290,7 +290,7 @@
    "notes": [
     "Toss-up"
    ],
-   "predicted_at": "2026-12-10T23:57-06:00",
+   "predicted_at": "2026-12-12T12:04-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -310,7 +310,7 @@
    "pred_margin": -2.02,
    "home_win_prob": 0.438,
    "notes": [],
-   "predicted_at": "2026-12-10T23:57-06:00",
+   "predicted_at": "2026-12-12T12:04-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -324,17 +324,19 @@
    "home_team": "CAR",
    "away_team": "NO",
    "home_qb": "Bryce Young",
-   "away_qb": "Tyler Shough",
+   "away_qb": "Spencer Rattler",
    "home_qb_flags": [],
    "away_qb_flags": [
-    "QB change from last game (Spencer Rattler)"
+    "Tyler Shough unavailable (Out)",
+    "backup QB projected to start"
    ],
-   "pred_margin": 5.68,
-   "home_win_prob": 0.6693,
+   "pred_margin": 8.69,
+   "home_win_prob": 0.7487,
    "notes": [
-    "NO: QB change from last game (Spencer Rattler)"
+    "NO: Tyler Shough unavailable (Out)",
+    "NO: backup QB projected to start"
    ],
-   "predicted_at": "2026-12-10T23:57-06:00",
+   "predicted_at": "2026-12-12T12:04-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -356,7 +358,7 @@
    "notes": [
     "Toss-up"
    ],
-   "predicted_at": "2026-12-10T23:57-06:00",
+   "predicted_at": "2026-12-12T12:04-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -376,7 +378,7 @@
    "pred_margin": 13.84,
    "home_win_prob": 0.8571,
    "notes": [],
-   "predicted_at": "2026-12-10T23:57-06:00",
+   "predicted_at": "2026-12-12T12:04-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -398,7 +400,7 @@
    "notes": [
     "LV: starter has limited NFL history"
    ],
-   "predicted_at": "2026-12-10T23:57-06:00",
+   "predicted_at": "2026-12-12T12:04-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -418,7 +420,7 @@
    "pred_margin": 4.3,
    "home_win_prob": 0.6299,
    "notes": [],
-   "predicted_at": "2026-12-10T23:57-06:00",
+   "predicted_at": "2026-12-12T12:04-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -438,7 +440,7 @@
    "pred_margin": 8.53,
    "home_win_prob": 0.7447,
    "notes": [],
-   "predicted_at": "2026-12-10T23:57-06:00",
+   "predicted_at": "2026-12-12T12:04-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -458,7 +460,7 @@
    "pred_margin": -5.08,
    "home_win_prob": 0.3476,
    "notes": [],
-   "predicted_at": "2026-12-10T23:57-06:00",
+   "predicted_at": "2026-12-12T12:04-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -478,7 +480,7 @@
    "pred_margin": 4.68,
    "home_win_prob": 0.6408,
    "notes": [],
-   "predicted_at": "2026-12-10T23:57-06:00",
+   "predicted_at": "2026-12-12T12:04-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
