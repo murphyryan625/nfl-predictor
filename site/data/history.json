@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-13T18:50-06:00",
+ "generated_at": "2026-12-14T00:46-06:00",
  "summary": {
   "all": {
-   "games": 206,
-   "wins": 140,
+   "games": 207,
+   "wins": 141,
    "losses": 65,
-   "brier": 0.2067,
-   "spread_mae": 9.55
+   "brier": 0.2063,
+   "spread_mae": 9.52
   },
   "live_only": {
-   "games": 87,
-   "wins": 61,
+   "games": 88,
+   "wins": 62,
    "losses": 26,
-   "brier": 0.1905,
-   "spread_mae": 9.42
+   "brier": 0.1897,
+   "spread_mae": 9.34
   }
  },
  "weekly": [
@@ -163,12 +163,12 @@
   {
    "season": 2026,
    "week": 14,
-   "games": 13,
-   "wins": 8,
+   "games": 14,
+   "wins": 9,
    "losses": 5,
-   "brier": 0.1726,
-   "spread_mae": 10.91,
-   "running_brier": 0.2067,
+   "brier": 0.1688,
+   "spread_mae": 10.28,
+   "running_brier": 0.2063,
    "live": true
   }
  ],
@@ -530,6 +530,32 @@
    "correct": 1.0,
    "spread_error": 19.47,
    "brier": 0.06517808999999998
+  },
+  {
+   "game_id": "2026_14_BUF_GB",
+   "season": 2026,
+   "week": 14,
+   "game_type": "REG",
+   "kickoff_ct": "2026-12-13T19:20:00-06:00",
+   "home_team": "GB",
+   "away_team": "BUF",
+   "home_qb": "Jordan Love",
+   "away_qb": "Josh Allen",
+   "home_qb_flags": [],
+   "away_qb_flags": [],
+   "pred_margin": -5.12,
+   "home_win_prob": 0.3464,
+   "notes": [],
+   "predicted_at": "2026-12-13T18:50-06:00",
+   "run": "refresh",
+   "home_score": 37.0,
+   "away_score": 40.0,
+   "margin": -3.0,
+   "pick": "BUF",
+   "pick_prob": 0.6536,
+   "correct": 1.0,
+   "spread_error": 2.12,
+   "brier": 0.11999296
   },
   {
    "game_id": "2026_13_KC_LA",

@@ -205,5 +205,5 @@ game_id,season,week,game_type,kickoff_ct,home_team,away_team,home_qb,away_qb,hom
 2026_14_LAC_LV,2026,14,REG,2026-12-13T15:05:00-06:00,LV,LAC,Fernando Mendoza,Justin Herbert,[],[],2.86,0.5872,"[""LV: starter has limited NFL history""]",2026-12-12T12:04-06:00,refresh,18.0,41.0
 2026_14_LA_SF,2026,14,REG,2026-12-13T15:25:00-06:00,SF,LA,Brock Purdy,Matthew Stafford,[],[],4.3,0.6299,[],2026-12-12T12:04-06:00,refresh,27.0,12.0
 2026_14_NYG_SEA,2026,14,REG,2026-12-13T15:25:00-06:00,SEA,NYG,Sam Darnold,J.J. McCarthy,[],[],8.53,0.7447,[],2026-12-12T12:04-06:00,refresh,38.0,10.0
-2026_14_BUF_GB,2026,14,REG,2026-12-13T19:20:00-06:00,GB,BUF,Jordan Love,Josh Allen,[],[],-5.12,0.3464,[],2026-12-13T18:50-06:00,refresh,,
-2026_14_PIT_JAX,2026,14,REG,2026-12-14T19:15:00-06:00,JAX,PIT,Trevor Lawrence,Mason Rudolph,[],[],4.7,0.6414,[],2026-12-13T18:50-06:00,refresh,,
+2026_14_BUF_GB,2026,14,REG,2026-12-13T19:20:00-06:00,GB,BUF,Jordan Love,Josh Allen,[],[],-5.12,0.3464,[],2026-12-13T18:50-06:00,refresh,37.0,40.0
+2026_14_PIT_JAX,2026,14,REG,2026-12-14T19:15:00-06:00,JAX,PIT,Trevor Lawrence,Mason Rudolph,[],[],4.7,0.6414,[],2026-12-14T00:46-06:00,refresh,,
