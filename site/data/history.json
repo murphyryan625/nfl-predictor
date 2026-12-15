@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-14T00:46-06:00",
+ "generated_at": "2026-12-15T04:06-06:00",
  "summary": {
   "all": {
-   "games": 207,
-   "wins": 141,
+   "games": 208,
+   "wins": 142,
    "losses": 65,
-   "brier": 0.2063,
-   "spread_mae": 9.52
+   "brier": 0.2059,
+   "spread_mae": 9.53
   },
   "live_only": {
-   "games": 88,
-   "wins": 62,
+   "games": 89,
+   "wins": 63,
    "losses": 26,
-   "brier": 0.1897,
-   "spread_mae": 9.34
+   "brier": 0.189,
+   "spread_mae": 9.38
   }
  },
  "weekly": [
@@ -163,12 +163,12 @@
   {
    "season": 2026,
    "week": 14,
-   "games": 14,
-   "wins": 9,
+   "games": 15,
+   "wins": 10,
    "losses": 5,
-   "brier": 0.1688,
-   "spread_mae": 10.28,
-   "running_brier": 0.2063,
+   "brier": 0.1661,
+   "spread_mae": 10.49,
+   "running_brier": 0.2059,
    "live": true
   }
  ],
@@ -556,6 +556,32 @@
    "correct": 1.0,
    "spread_error": 2.12,
    "brier": 0.11999296
+  },
+  {
+   "game_id": "2026_14_PIT_JAX",
+   "season": 2026,
+   "week": 14,
+   "game_type": "REG",
+   "kickoff_ct": "2026-12-14T19:15:00-06:00",
+   "home_team": "JAX",
+   "away_team": "PIT",
+   "home_qb": "Trevor Lawrence",
+   "away_qb": "Mason Rudolph",
+   "home_qb_flags": [],
+   "away_qb_flags": [],
+   "pred_margin": 4.7,
+   "home_win_prob": 0.6414,
+   "notes": [],
+   "predicted_at": "2026-12-14T00:46-06:00",
+   "run": "refresh",
+   "home_score": 27.0,
+   "away_score": 9.0,
+   "margin": 18.0,
+   "pick": "JAX",
+   "pick_prob": 0.6414,
+   "correct": 1.0,
+   "spread_error": 13.3,
+   "brier": 0.12859396000000003
   },
   {
    "game_id": "2026_13_KC_LA",
