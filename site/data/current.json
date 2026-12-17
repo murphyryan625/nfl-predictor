@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:45-06:00",
+ "generated_at": "2026-12-17T11:57-06:00",
  "season": 2026,
  "week": 15,
  "teams": {
@@ -180,8 +180,8 @@
    "pred_margin": -13.13,
    "home_win_prob": 0.1558,
    "notes": [],
-   "predicted_at": "2026-12-15T22:45-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-17T11:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -200,8 +200,8 @@
    "pred_margin": -12.3,
    "home_win_prob": 0.1715,
    "notes": [],
-   "predicted_at": "2026-12-15T22:45-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-17T11:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -220,8 +220,8 @@
    "pred_margin": 3.92,
    "home_win_prob": 0.6186,
    "notes": [],
-   "predicted_at": "2026-12-15T22:45-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-17T11:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -240,8 +240,8 @@
    "pred_margin": 6.66,
    "home_win_prob": 0.6962,
    "notes": [],
-   "predicted_at": "2026-12-15T22:45-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-17T11:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -260,8 +260,8 @@
    "pred_margin": 4.49,
    "home_win_prob": 0.6354,
    "notes": [],
-   "predicted_at": "2026-12-15T22:45-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-17T11:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -282,8 +282,8 @@
    "notes": [
     "Toss-up"
    ],
-   "predicted_at": "2026-12-15T22:45-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-17T11:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -304,8 +304,8 @@
    "notes": [
     "Toss-up"
    ],
-   "predicted_at": "2026-12-15T22:45-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-17T11:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -326,8 +326,8 @@
    "notes": [
     "Toss-up"
    ],
-   "predicted_at": "2026-12-15T22:45-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-17T11:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -346,8 +346,8 @@
    "pred_margin": -2.85,
    "home_win_prob": 0.413,
    "notes": [],
-   "predicted_at": "2026-12-15T22:45-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-17T11:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -368,8 +368,8 @@
    "notes": [
     "MIA: starter has limited NFL history"
    ],
-   "predicted_at": "2026-12-15T22:45-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-17T11:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -385,17 +385,15 @@
    "away_qb": "Tyler Shough",
    "home_qb_flags": [],
    "away_qb_flags": [
-    "Tyler Shough was out last week \u2014 this week's injury report isn't out yet",
     "QB change from last game (Spencer Rattler)"
    ],
    "pred_margin": 7.34,
    "home_win_prob": 0.7144,
    "notes": [
-    "NO: Tyler Shough was out last week \u2014 this week's injury report isn't out yet",
     "NO: QB change from last game (Spencer Rattler)"
    ],
-   "predicted_at": "2026-12-15T22:45-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-17T11:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -407,21 +405,18 @@
    "kickoff_ct": "2026-12-20T15:05:00-06:00",
    "home_team": "ARI",
    "away_team": "NYJ",
-   "home_qb": "Carson Beck",
+   "home_qb": "Kedon Slovis",
    "away_qb": "Geno Smith",
-   "home_qb_flags": [
-    "QB change from last game (Kedon Slovis)"
-   ],
+   "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": -1.15,
-   "home_win_prob": 0.4647,
+   "pred_margin": 0.67,
+   "home_win_prob": 0.5205,
    "notes": [
-    "ARI: QB change from last game (Kedon Slovis)",
     "ARI: starter has limited NFL history",
     "Toss-up"
    ],
-   "predicted_at": "2026-12-15T22:45-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-17T11:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -440,8 +435,8 @@
    "pred_margin": 5.84,
    "home_win_prob": 0.6737,
    "notes": [],
-   "predicted_at": "2026-12-15T22:45-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-17T11:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -462,8 +457,8 @@
    "notes": [
     "LV: starter has limited NFL history"
    ],
-   "predicted_at": "2026-12-15T22:45-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-17T11:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -484,8 +479,8 @@
    "notes": [
     "Toss-up"
    ],
-   "predicted_at": "2026-12-15T22:45-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-17T11:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -504,8 +499,8 @@
    "pred_margin": 8.79,
    "home_win_prob": 0.751,
    "notes": [],
-   "predicted_at": "2026-12-15T22:45-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-17T11:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   }
