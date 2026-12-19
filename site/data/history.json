@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-17T17:41-06:00",
+ "generated_at": "2026-12-19T03:08-06:00",
  "summary": {
   "all": {
-   "games": 208,
-   "wins": 142,
+   "games": 209,
+   "wins": 143,
    "losses": 65,
-   "brier": 0.2059,
-   "spread_mae": 9.53
+   "brier": 0.2051,
+   "spread_mae": 9.5
   },
   "live_only": {
-   "games": 89,
-   "wins": 63,
+   "games": 90,
+   "wins": 64,
    "losses": 26,
-   "brier": 0.189,
-   "spread_mae": 9.38
+   "brier": 0.1871,
+   "spread_mae": 9.31
   }
  },
  "weekly": [
@@ -170,9 +170,46 @@
    "spread_mae": 10.49,
    "running_brier": 0.2059,
    "live": true
+  },
+  {
+   "season": 2026,
+   "week": 15,
+   "games": 1,
+   "wins": 1,
+   "losses": 0,
+   "brier": 0.0243,
+   "spread_mae": 3.13,
+   "running_brier": 0.2051,
+   "live": true
   }
  ],
  "games": [
+  {
+   "game_id": "2026_15_SF_LAC",
+   "season": 2026,
+   "week": 15,
+   "game_type": "REG",
+   "kickoff_ct": "2026-12-17T19:15:00-06:00",
+   "home_team": "LAC",
+   "away_team": "SF",
+   "home_qb": "Justin Herbert",
+   "away_qb": "Brock Purdy",
+   "home_qb_flags": [],
+   "away_qb_flags": [],
+   "pred_margin": -13.13,
+   "home_win_prob": 0.1558,
+   "notes": [],
+   "predicted_at": "2026-12-17T17:41-06:00",
+   "run": "refresh",
+   "home_score": 21.0,
+   "away_score": 31.0,
+   "margin": -10.0,
+   "pick": "SF",
+   "pick_prob": 0.8442000000000001,
+   "correct": 1.0,
+   "spread_error": 3.130000000000001,
+   "brier": 0.02427364
+  },
   {
    "game_id": "2026_14_MIN_NE",
    "season": 2026,

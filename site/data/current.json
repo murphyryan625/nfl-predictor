@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:41-06:00",
+ "generated_at": "2026-12-19T03:08-06:00",
  "season": 2026,
  "week": 15,
  "teams": {
@@ -182,8 +182,8 @@
    "notes": [],
    "predicted_at": "2026-12-17T17:41-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 21.0,
+   "away_score": 31.0
   },
   {
    "game_id": "2026_15_SEA_PHI",
@@ -197,10 +197,10 @@
    "away_qb": "Sam Darnold",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": -12.3,
-   "home_win_prob": 0.1715,
+   "pred_margin": -12.29,
+   "home_win_prob": 0.1717,
    "notes": [],
-   "predicted_at": "2026-12-17T17:41-06:00",
+   "predicted_at": "2026-12-19T03:08-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -220,7 +220,7 @@
    "pred_margin": 3.92,
    "home_win_prob": 0.6186,
    "notes": [],
-   "predicted_at": "2026-12-17T17:41-06:00",
+   "predicted_at": "2026-12-19T03:08-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -240,7 +240,7 @@
    "pred_margin": 6.66,
    "home_win_prob": 0.6962,
    "notes": [],
-   "predicted_at": "2026-12-17T17:41-06:00",
+   "predicted_at": "2026-12-19T03:08-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -257,10 +257,10 @@
    "away_qb": "Jacoby Brissett",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": 4.49,
-   "home_win_prob": 0.6354,
+   "pred_margin": 4.5,
+   "home_win_prob": 0.6356,
    "notes": [],
-   "predicted_at": "2026-12-17T17:41-06:00",
+   "predicted_at": "2026-12-19T03:08-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -277,12 +277,12 @@
    "away_qb": "Joe Burrow",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": -1.52,
-   "home_win_prob": 0.4534,
+   "pred_margin": -1.51,
+   "home_win_prob": 0.4536,
    "notes": [
     "Toss-up"
    ],
-   "predicted_at": "2026-12-17T17:41-06:00",
+   "predicted_at": "2026-12-19T03:08-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -300,11 +300,11 @@
    "home_qb_flags": [],
    "away_qb_flags": [],
    "pred_margin": 0.99,
-   "home_win_prob": 0.5303,
+   "home_win_prob": 0.5304,
    "notes": [
     "Toss-up"
    ],
-   "predicted_at": "2026-12-17T17:41-06:00",
+   "predicted_at": "2026-12-19T03:08-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -322,11 +322,11 @@
    "home_qb_flags": [],
    "away_qb_flags": [],
    "pred_margin": 1.13,
-   "home_win_prob": 0.5347,
+   "home_win_prob": 0.5346,
    "notes": [
     "Toss-up"
    ],
-   "predicted_at": "2026-12-17T17:41-06:00",
+   "predicted_at": "2026-12-19T03:08-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -340,13 +340,23 @@
    "home_team": "HOU",
    "away_team": "JAX",
    "home_qb": "C.J. Stroud",
-   "away_qb": "Trevor Lawrence",
+   "away_qb": "Quinn Ewers",
    "home_qb_flags": [],
-   "away_qb_flags": [],
-   "pred_margin": -2.85,
-   "home_win_prob": 0.413,
-   "notes": [],
-   "predicted_at": "2026-12-17T17:41-06:00",
+   "away_qb_flags": [
+    "Trevor Lawrence unavailable (Out)",
+    "backup QB projected to start",
+    "QB change from last game (Trevor Lawrence)"
+   ],
+   "pred_margin": 1.39,
+   "home_win_prob": 0.5425,
+   "notes": [
+    "JAX: Trevor Lawrence unavailable (Out)",
+    "JAX: backup QB projected to start",
+    "JAX: QB change from last game (Trevor Lawrence)",
+    "JAX: starter has limited NFL history",
+    "Toss-up"
+   ],
+   "predicted_at": "2026-12-19T03:08-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -363,12 +373,12 @@
    "away_qb": "Kyle McCord",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": 13.72,
-   "home_win_prob": 0.8549,
+   "pred_margin": 13.71,
+   "home_win_prob": 0.8547,
    "notes": [
     "MIA: starter has limited NFL history"
    ],
-   "predicted_at": "2026-12-17T17:41-06:00",
+   "predicted_at": "2026-12-19T03:08-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -382,17 +392,19 @@
    "home_team": "TB",
    "away_team": "NO",
    "home_qb": "Baker Mayfield",
-   "away_qb": "Tyler Shough",
+   "away_qb": "Spencer Rattler",
    "home_qb_flags": [],
    "away_qb_flags": [
-    "QB change from last game (Spencer Rattler)"
+    "Tyler Shough unavailable (Out)",
+    "backup QB projected to start"
    ],
-   "pred_margin": 7.34,
-   "home_win_prob": 0.7144,
+   "pred_margin": 9.93,
+   "home_win_prob": 0.778,
    "notes": [
-    "NO: QB change from last game (Spencer Rattler)"
+    "NO: Tyler Shough unavailable (Out)",
+    "NO: backup QB projected to start"
    ],
-   "predicted_at": "2026-12-17T17:41-06:00",
+   "predicted_at": "2026-12-19T03:08-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -409,13 +421,13 @@
    "away_qb": "Geno Smith",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": 0.67,
-   "home_win_prob": 0.5205,
+   "pred_margin": 0.66,
+   "home_win_prob": 0.5204,
    "notes": [
     "ARI: starter has limited NFL history",
     "Toss-up"
    ],
-   "predicted_at": "2026-12-17T17:41-06:00",
+   "predicted_at": "2026-12-19T03:08-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -433,9 +445,9 @@
    "home_qb_flags": [],
    "away_qb_flags": [],
    "pred_margin": 5.84,
-   "home_win_prob": 0.6737,
+   "home_win_prob": 0.6736,
    "notes": [],
-   "predicted_at": "2026-12-17T17:41-06:00",
+   "predicted_at": "2026-12-19T03:08-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -457,7 +469,7 @@
    "notes": [
     "LV: starter has limited NFL history"
    ],
-   "predicted_at": "2026-12-17T17:41-06:00",
+   "predicted_at": "2026-12-19T03:08-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -474,12 +486,12 @@
    "away_qb": "Jared Goff",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": 1.04,
-   "home_win_prob": 0.5321,
+   "pred_margin": 1.05,
+   "home_win_prob": 0.5323,
    "notes": [
     "Toss-up"
    ],
-   "predicted_at": "2026-12-17T17:41-06:00",
+   "predicted_at": "2026-12-19T03:08-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -497,9 +509,9 @@
    "home_qb_flags": [],
    "away_qb_flags": [],
    "pred_margin": 8.79,
-   "home_win_prob": 0.751,
+   "home_win_prob": 0.7511,
    "notes": [],
-   "predicted_at": "2026-12-17T17:41-06:00",
+   "predicted_at": "2026-12-19T03:08-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
