@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:18-06:00",
+ "generated_at": "2026-12-21T15:05-06:00",
  "season": 2026,
  "week": 15,
  "teams": {
@@ -242,8 +242,8 @@
    "notes": [],
    "predicted_at": "2026-12-20T09:14-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 21.0,
+   "away_score": 22.0
   },
   {
    "game_id": "2026_15_BAL_PIT",
@@ -262,8 +262,8 @@
    "notes": [],
    "predicted_at": "2026-12-20T09:14-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 13.0,
+   "away_score": 13.0
   },
   {
    "game_id": "2026_15_CIN_CAR",
@@ -284,8 +284,8 @@
    ],
    "predicted_at": "2026-12-20T09:14-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 45.0,
+   "away_score": 20.0
   },
   {
    "game_id": "2026_15_CLE_NYG",
@@ -306,8 +306,8 @@
    ],
    "predicted_at": "2026-12-20T09:14-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 21.0,
+   "away_score": 13.0
   },
   {
    "game_id": "2026_15_IND_TEN",
@@ -328,8 +328,8 @@
    ],
    "predicted_at": "2026-12-20T09:14-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 20.0,
+   "away_score": 14.0
   },
   {
    "game_id": "2026_15_JAX_HOU",
@@ -358,8 +358,8 @@
    ],
    "predicted_at": "2026-12-20T09:14-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 10.0,
+   "away_score": 16.0
   },
   {
    "game_id": "2026_15_MIA_GB",
@@ -385,8 +385,8 @@
    ],
    "predicted_at": "2026-12-20T09:14-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 28.0,
+   "away_score": 7.0
   },
   {
    "game_id": "2026_15_NO_TB",
@@ -411,8 +411,8 @@
    ],
    "predicted_at": "2026-12-20T09:14-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 20.0,
+   "away_score": 32.0
   },
   {
    "game_id": "2026_15_NYJ_ARI",
@@ -434,8 +434,8 @@
    ],
    "predicted_at": "2026-12-20T14:18-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 14.0,
+   "away_score": 35.0
   },
   {
    "game_id": "2026_15_DAL_LA",
@@ -454,8 +454,8 @@
    "notes": [],
    "predicted_at": "2026-12-20T14:18-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 30.0,
+   "away_score": 23.0
   },
   {
    "game_id": "2026_15_DEN_LV",
@@ -476,8 +476,8 @@
    ],
    "predicted_at": "2026-12-20T14:18-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 30.0,
+   "away_score": 31.0
   },
   {
    "game_id": "2026_15_DET_MIN",
@@ -498,8 +498,8 @@
    ],
    "predicted_at": "2026-12-20T14:18-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 24.0,
+   "away_score": 27.0
   },
   {
    "game_id": "2026_15_NE_KC",
