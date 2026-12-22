@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-21T15:05-06:00",
+ "generated_at": "2026-12-22T11:33-06:00",
  "summary": {
   "all": {
-   "games": 223,
+   "games": 224,
    "wins": 150,
-   "losses": 71,
-   "brier": 0.2059,
-   "spread_mae": 9.48
+   "losses": 72,
+   "brier": 0.2075,
+   "spread_mae": 9.49
   },
   "live_only": {
-   "games": 104,
+   "games": 105,
    "wins": 71,
-   "losses": 32,
-   "brier": 0.1914,
-   "spread_mae": 9.29
+   "losses": 33,
+   "brier": 0.195,
+   "spread_mae": 9.31
   }
  },
  "weekly": [
@@ -174,12 +174,12 @@
   {
    "season": 2026,
    "week": 15,
-   "games": 15,
+   "games": 16,
    "wins": 8,
-   "losses": 6,
-   "brier": 0.2058,
-   "spread_mae": 8.73,
-   "running_brier": 0.2059,
+   "losses": 7,
+   "brier": 0.2282,
+   "spread_mae": 8.92,
+   "running_brier": 0.2075,
    "live": true
   }
  ],
@@ -609,6 +609,36 @@
    "correct": 0.0,
    "spread_error": 4.05,
    "brier": 0.28323684
+  },
+  {
+   "game_id": "2026_15_NE_KC",
+   "season": 2026,
+   "week": 15,
+   "game_type": "REG",
+   "kickoff_ct": "2026-12-21T19:15:00-06:00",
+   "home_team": "KC",
+   "away_team": "NE",
+   "home_qb": "Patrick Mahomes",
+   "away_qb": "Tommy DeVito",
+   "home_qb_flags": [],
+   "away_qb_flags": [
+    "Tommy DeVito questionable"
+   ],
+   "pred_margin": 8.8,
+   "home_win_prob": 0.7513,
+   "notes": [
+    "NE: Tommy DeVito questionable"
+   ],
+   "predicted_at": "2026-12-20T14:18-06:00",
+   "run": "refresh",
+   "home_score": 20.0,
+   "away_score": 23.0,
+   "margin": -3.0,
+   "pick": "KC",
+   "pick_prob": 0.7513,
+   "correct": 0.0,
+   "spread_error": 11.8,
+   "brier": 0.56445169
   },
   {
    "game_id": "2026_14_MIN_NE",
