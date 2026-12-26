@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:21-06:00",
+ "generated_at": "2026-12-26T03:52-06:00",
  "season": 2026,
  "week": 16,
  "teams": {
@@ -186,8 +186,8 @@
    ],
    "predicted_at": "2026-12-24T18:21-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 13.0,
+   "away_score": 17.0
   },
   {
    "game_id": "2026_16_GB_CHI",
@@ -206,8 +206,8 @@
    "notes": [],
    "predicted_at": "2026-12-24T18:21-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 21.0,
+   "away_score": 19.0
   },
   {
    "game_id": "2026_16_BUF_DEN",
@@ -226,8 +226,8 @@
    "notes": [],
    "predicted_at": "2026-12-24T18:21-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 20.0,
+   "away_score": 24.0
   },
   {
    "game_id": "2026_16_LA_SEA",
@@ -246,8 +246,8 @@
    "notes": [],
    "predicted_at": "2026-12-24T18:21-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 20.0,
+   "away_score": 13.0
   },
   {
    "game_id": "2026_16_CIN_IND",
@@ -261,10 +261,10 @@
    "away_qb": "Joe Burrow",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": -5.06,
-   "home_win_prob": 0.3482,
+   "pred_margin": -5.07,
+   "home_win_prob": 0.3478,
    "notes": [],
-   "predicted_at": "2026-12-24T18:21-06:00",
+   "predicted_at": "2026-12-26T03:52-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -281,10 +281,10 @@
    "away_qb": "Jayden Daniels",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": 6.9,
+   "pred_margin": 6.89,
    "home_win_prob": 0.7027,
    "notes": [],
-   "predicted_at": "2026-12-24T18:21-06:00",
+   "predicted_at": "2026-12-26T03:52-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -297,22 +297,24 @@
    "kickoff_ct": "2026-12-27T12:00:00-06:00",
    "home_team": "NO",
    "away_team": "ARI",
-   "home_qb": "Tyler Shough",
+   "home_qb": "Spencer Rattler",
    "away_qb": "Carson Beck",
    "home_qb_flags": [
-    "QB change from last game (Spencer Rattler)"
+    "Tyler Shough unavailable (Out)",
+    "backup QB projected to start"
    ],
    "away_qb_flags": [
     "QB change from last game (Kedon Slovis)"
    ],
-   "pred_margin": 6.67,
-   "home_win_prob": 0.6966,
+   "pred_margin": 4.28,
+   "home_win_prob": 0.6296,
    "notes": [
-    "NO: QB change from last game (Spencer Rattler)",
+    "NO: Tyler Shough unavailable (Out)",
+    "NO: backup QB projected to start",
     "ARI: QB change from last game (Kedon Slovis)",
     "ARI: starter has limited NFL history"
    ],
-   "predicted_at": "2026-12-24T18:21-06:00",
+   "predicted_at": "2026-12-26T03:52-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -331,13 +333,13 @@
     "QB change from last game (Mason Rudolph)"
    ],
    "away_qb_flags": [],
-   "pred_margin": -2.31,
+   "pred_margin": -2.3,
    "home_win_prob": 0.4294,
    "notes": [
     "PIT: QB change from last game (Mason Rudolph)",
     "PIT: starter has no NFL dropbacks \u2014 rated as replacement level"
    ],
-   "predicted_at": "2026-12-24T18:21-06:00",
+   "predicted_at": "2026-12-26T03:52-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -354,12 +356,12 @@
    "away_qb": "Shedeur Sanders",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": 1.5,
-   "home_win_prob": 0.546,
+   "pred_margin": 1.49,
+   "home_win_prob": 0.5459,
    "notes": [
     "Toss-up"
    ],
-   "predicted_at": "2026-12-24T18:21-06:00",
+   "predicted_at": "2026-12-26T03:52-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -379,11 +381,11 @@
    ],
    "away_qb_flags": [],
    "pred_margin": -1.65,
-   "home_win_prob": 0.4493,
+   "home_win_prob": 0.4494,
    "notes": [
     "MIA: QB change from last game (Kyle McCord)"
    ],
-   "predicted_at": "2026-12-24T18:21-06:00",
+   "predicted_at": "2026-12-26T03:52-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -399,11 +401,15 @@
    "home_qb": "Geno Smith",
    "away_qb": "Tommy DeVito",
    "home_qb_flags": [],
-   "away_qb_flags": [],
+   "away_qb_flags": [
+    "Tommy DeVito questionable"
+   ],
    "pred_margin": 1.99,
    "home_win_prob": 0.561,
-   "notes": [],
-   "predicted_at": "2026-12-24T18:21-06:00",
+   "notes": [
+    "NE: Tommy DeVito questionable"
+   ],
+   "predicted_at": "2026-12-26T03:52-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -423,12 +429,12 @@
    ],
    "away_qb_flags": [],
    "pred_margin": -1.48,
-   "home_win_prob": 0.4545,
+   "home_win_prob": 0.4546,
    "notes": [
     "ATL: QB change from last game (Andy Dalton)",
     "Toss-up"
    ],
-   "predicted_at": "2026-12-24T18:21-06:00",
+   "predicted_at": "2026-12-26T03:52-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -445,12 +451,12 @@
    "away_qb": "Cam Ward",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": -1.76,
-   "home_win_prob": 0.4461,
+   "pred_margin": -1.75,
+   "home_win_prob": 0.4462,
    "notes": [
     "LV: starter has limited NFL history"
    ],
-   "predicted_at": "2026-12-24T18:21-06:00",
+   "predicted_at": "2026-12-26T03:52-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -467,10 +473,10 @@
    "away_qb": "Brock Purdy",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": -5.86,
-   "home_win_prob": 0.3255,
+   "pred_margin": -5.87,
+   "home_win_prob": 0.3253,
    "notes": [],
-   "predicted_at": "2026-12-24T18:21-06:00",
+   "predicted_at": "2026-12-26T03:52-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -488,9 +494,9 @@
    "home_qb_flags": [],
    "away_qb_flags": [],
    "pred_margin": -4.32,
-   "home_win_prob": 0.3695,
+   "home_win_prob": 0.3693,
    "notes": [],
-   "predicted_at": "2026-12-24T18:21-06:00",
+   "predicted_at": "2026-12-26T03:52-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
@@ -507,10 +513,10 @@
    "away_qb": "J.J. McCarthy",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": 9.61,
+   "pred_margin": 9.6,
    "home_win_prob": 0.7707,
    "notes": [],
-   "predicted_at": "2026-12-24T18:21-06:00",
+   "predicted_at": "2026-12-26T03:52-06:00",
    "run": "refresh",
    "home_score": null,
    "away_score": null
