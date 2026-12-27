@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-26T13:24-06:00",
+ "generated_at": "2026-12-27T10:06-06:00",
  "summary": {
   "all": {
-   "games": 228,
-   "wins": 154,
-   "losses": 72,
-   "brier": 0.2065,
-   "spread_mae": 9.36
+   "games": 230,
+   "wins": 155,
+   "losses": 73,
+   "brier": 0.2074,
+   "spread_mae": 9.39
   },
   "live_only": {
-   "games": 109,
-   "wins": 75,
-   "losses": 33,
-   "brier": 0.1933,
-   "spread_mae": 9.04
+   "games": 111,
+   "wins": 76,
+   "losses": 34,
+   "brier": 0.1953,
+   "spread_mae": 9.12
   }
  },
  "weekly": [
@@ -185,12 +185,12 @@
   {
    "season": 2026,
    "week": 16,
-   "games": 4,
-   "wins": 4,
-   "losses": 0,
-   "brier": 0.1486,
-   "spread_mae": 2.0,
-   "running_brier": 0.2065,
+   "games": 6,
+   "wins": 5,
+   "losses": 1,
+   "brier": 0.2015,
+   "spread_mae": 5.81,
+   "running_brier": 0.2074,
    "live": true
   }
  ],
@@ -302,6 +302,58 @@
    "correct": 1.0,
    "spread_error": 3.9,
    "brier": 0.16434916
+  },
+  {
+   "game_id": "2026_16_CIN_IND",
+   "season": 2026,
+   "week": 16,
+   "game_type": "REG",
+   "kickoff_ct": "2026-12-26T15:30:00-06:00",
+   "home_team": "IND",
+   "away_team": "CIN",
+   "home_qb": "Anthony Richardson Sr.",
+   "away_qb": "Joe Burrow",
+   "home_qb_flags": [],
+   "away_qb_flags": [],
+   "pred_margin": -5.07,
+   "home_win_prob": 0.3478,
+   "notes": [],
+   "predicted_at": "2026-12-26T13:24-06:00",
+   "run": "refresh",
+   "home_score": 23.0,
+   "away_score": 41.0,
+   "margin": -18.0,
+   "pick": "CIN",
+   "pick_prob": 0.6522,
+   "correct": 1.0,
+   "spread_error": 12.93,
+   "brier": 0.12096484
+  },
+  {
+   "game_id": "2026_16_WAS_MIN",
+   "season": 2026,
+   "week": 16,
+   "game_type": "REG",
+   "kickoff_ct": "2026-12-26T19:00:00-06:00",
+   "home_team": "MIN",
+   "away_team": "WAS",
+   "home_qb": "Kirk Cousins",
+   "away_qb": "Jayden Daniels",
+   "home_qb_flags": [],
+   "away_qb_flags": [],
+   "pred_margin": 6.89,
+   "home_win_prob": 0.7027,
+   "notes": [],
+   "predicted_at": "2026-12-26T13:24-06:00",
+   "run": "refresh",
+   "home_score": 10.0,
+   "away_score": 17.0,
+   "margin": -7.0,
+   "pick": "MIN",
+   "pick_prob": 0.7027,
+   "correct": 0.0,
+   "spread_error": 13.89,
+   "brier": 0.49378729
   },
   {
    "game_id": "2026_15_SF_LAC",
