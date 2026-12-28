@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T15:01-06:00",
+ "generated_at": "2026-12-28T16:30-06:00",
  "season": 2026,
  "week": 16,
  "teams": {
@@ -316,8 +316,8 @@
    ],
    "predicted_at": "2026-12-27T10:06-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 41.0,
+   "away_score": 16.0
   },
   {
    "game_id": "2026_16_CAR_PIT",
@@ -341,8 +341,8 @@
    ],
    "predicted_at": "2026-12-27T10:06-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 6.0,
+   "away_score": 16.0
   },
   {
    "game_id": "2026_16_CLE_BAL",
@@ -363,8 +363,8 @@
    ],
    "predicted_at": "2026-12-27T10:06-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 23.0,
+   "away_score": 20.0
   },
   {
    "game_id": "2026_16_LAC_MIA",
@@ -387,8 +387,8 @@
    ],
    "predicted_at": "2026-12-27T10:06-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 20.0,
+   "away_score": 22.0
   },
   {
    "game_id": "2026_16_NE_NYJ",
@@ -411,8 +411,8 @@
    ],
    "predicted_at": "2026-12-27T10:06-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 34.0,
+   "away_score": 0.0
   },
   {
    "game_id": "2026_16_TB_ATL",
@@ -436,8 +436,8 @@
    ],
    "predicted_at": "2026-12-27T10:06-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 9.0,
+   "away_score": 26.0
   },
   {
    "game_id": "2026_16_TEN_LV",
@@ -458,8 +458,8 @@
    ],
    "predicted_at": "2026-12-27T15:01-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 16.0,
+   "away_score": 10.0
   },
   {
    "game_id": "2026_16_SF_KC",
@@ -478,8 +478,8 @@
    "notes": [],
    "predicted_at": "2026-12-27T15:01-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 20.0,
+   "away_score": 9.0
   },
   {
    "game_id": "2026_16_JAX_DAL",
@@ -498,8 +498,8 @@
    "notes": [],
    "predicted_at": "2026-12-27T15:01-06:00",
    "run": "refresh",
-   "home_score": null,
-   "away_score": null
+   "home_score": 24.0,
+   "away_score": 30.0
   },
   {
    "game_id": "2026_16_NYG_DET",
