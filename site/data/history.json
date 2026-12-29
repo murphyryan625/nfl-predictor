@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-28T16:30-06:00",
+ "generated_at": "2026-12-29T11:59-06:00",
  "summary": {
   "all": {
-   "games": 239,
-   "wins": 162,
+   "games": 240,
+   "wins": 163,
    "losses": 75,
-   "brier": 0.2081,
-   "spread_mae": 9.48
+   "brier": 0.2074,
+   "spread_mae": 9.45
   },
   "live_only": {
-   "games": 120,
-   "wins": 83,
+   "games": 121,
+   "wins": 84,
    "losses": 36,
-   "brier": 0.1976,
-   "spread_mae": 9.31
+   "brier": 0.1964,
+   "spread_mae": 9.25
   }
  },
  "weekly": [
@@ -185,12 +185,12 @@
   {
    "season": 2026,
    "week": 16,
-   "games": 15,
-   "wins": 12,
+   "games": 16,
+   "wins": 13,
    "losses": 3,
-   "brier": 0.2159,
-   "spread_mae": 9.27,
-   "running_brier": 0.2081,
+   "brier": 0.2057,
+   "spread_mae": 8.85,
+   "running_brier": 0.2074,
    "live": true
   }
  ],
@@ -620,6 +620,32 @@
    "correct": 1.0,
    "spread_error": 1.71,
    "brier": 0.13712209
+  },
+  {
+   "game_id": "2026_16_NYG_DET",
+   "season": 2026,
+   "week": 16,
+   "game_type": "REG",
+   "kickoff_ct": "2026-12-28T19:15:00-06:00",
+   "home_team": "DET",
+   "away_team": "NYG",
+   "home_qb": "Jared Goff",
+   "away_qb": "J.J. McCarthy",
+   "home_qb_flags": [],
+   "away_qb_flags": [],
+   "pred_margin": 9.59,
+   "home_win_prob": 0.7705,
+   "notes": [],
+   "predicted_at": "2026-12-27T15:01-06:00",
+   "run": "refresh",
+   "home_score": 17.0,
+   "away_score": 10.0,
+   "margin": 7.0,
+   "pick": "DET",
+   "pick_prob": 0.7705,
+   "correct": 1.0,
+   "spread_error": 2.59,
+   "brier": 0.052670250000000016
   },
   {
    "game_id": "2026_15_SF_LAC",

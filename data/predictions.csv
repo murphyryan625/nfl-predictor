@@ -238,4 +238,20 @@ game_id,season,week,game_type,kickoff_ct,home_team,away_team,home_qb,away_qb,hom
 2026_16_TEN_LV,2026,16,REG,2026-12-27T15:05:00-06:00,LV,TEN,Fernando Mendoza,Cam Ward,[],[],-1.75,0.4462,"[""LV: starter has limited NFL history""]",2026-12-27T15:01-06:00,refresh,16.0,10.0
 2026_16_SF_KC,2026,16,REG,2026-12-27T15:25:00-06:00,KC,SF,Patrick Mahomes,Brock Purdy,[],[],-5.88,0.3249,[],2026-12-27T15:01-06:00,refresh,20.0,9.0
 2026_16_JAX_DAL,2026,16,REG,2026-12-27T19:20:00-06:00,DAL,JAX,Dak Prescott,Trevor Lawrence,[],[],-4.29,0.3703,[],2026-12-27T15:01-06:00,refresh,24.0,30.0
-2026_16_NYG_DET,2026,16,REG,2026-12-28T19:15:00-06:00,DET,NYG,Jared Goff,J.J. McCarthy,[],[],9.59,0.7705,[],2026-12-27T15:01-06:00,refresh,,
+2026_16_NYG_DET,2026,16,REG,2026-12-28T19:15:00-06:00,DET,NYG,Jared Goff,J.J. McCarthy,[],[],9.59,0.7705,[],2026-12-27T15:01-06:00,refresh,17.0,10.0
+2026_17_BAL_CIN,2026,17,REG,2026-12-31T19:15:00-06:00,CIN,BAL,Joe Burrow,Jacoby Brissett,[],[],8.02,0.7321,[],2026-12-29T11:59-06:00,full,,
+2026_17_WAS_JAX,2026,17,REG,2027-01-02T15:30:00-06:00,JAX,WAS,Trevor Lawrence,Jayden Daniels,[],[],8.03,0.7322,[],2026-12-29T11:59-06:00,full,,
+2026_17_KC_LAC,2026,17,REG,2027-01-02T19:00:00-06:00,LAC,KC,Justin Herbert,Patrick Mahomes,[],[],-6.62,0.3046,[],2026-12-29T11:59-06:00,full,,
+2026_17_BUF_MIA,2026,17,REG,2027-01-03T12:00:00-06:00,MIA,BUF,Kyle McCord,Josh Allen,[],[],-15.58,0.1146,"[""MIA: starter has limited NFL history""]",2026-12-29T11:59-06:00,full,,
+2026_17_IND_CLE,2026,17,REG,2027-01-03T12:00:00-06:00,CLE,IND,Shedeur Sanders,Anthony Richardson Sr.,[],[],4.0,0.6212,[],2026-12-29T11:59-06:00,full,,
+2026_17_LA_TB,2026,17,REG,2027-01-03T12:00:00-06:00,TB,LA,Baker Mayfield,Matthew Stafford,[],[],-3.66,0.3887,[],2026-12-29T11:59-06:00,full,,
+2026_17_MIN_NYJ,2026,17,REG,2027-01-03T12:00:00-06:00,NYJ,MIN,Geno Smith,Kirk Cousins,[],[],-1.75,0.4462,[],2026-12-29T11:59-06:00,full,,
+2026_17_NO_ATL,2026,17,REG,2027-01-03T12:00:00-06:00,ATL,NO,Daniel Jones,Tyler Shough,[],"[""Tyler Shough was out last week \u2014 this week's injury report isn't out yet"", ""QB change from last game (Spencer Rattler)""]",-0.99,0.4695,"[""NO: Tyler Shough was out last week \u2014 this week's injury report isn't out yet"", ""NO: QB change from last game (Spencer Rattler)"", ""Toss-up""]",2026-12-29T11:59-06:00,full,,
+2026_17_NYG_DAL,2026,17,REG,2027-01-03T12:00:00-06:00,DAL,NYG,Dak Prescott,J.J. McCarthy,[],[],3.96,0.6199,[],2026-12-29T11:59-06:00,full,,
+2026_17_PIT_TEN,2026,17,REG,2027-01-03T12:00:00-06:00,TEN,PIT,Cam Ward,Drew Allar,[],"[""QB change from last game (Will Howard)""]",-0.08,0.4976,"[""PIT: QB change from last game (Will Howard)"", ""PIT: starter has limited NFL history"", ""Toss-up""]",2026-12-29T11:59-06:00,full,,
+2026_17_SEA_CAR,2026,17,REG,2027-01-03T12:00:00-06:00,CAR,SEA,Bryce Young,Sam Darnold,[],[],-3.36,0.3978,[],2026-12-29T11:59-06:00,full,,
+2026_17_LV_ARI,2026,17,REG,2027-01-03T15:05:00-06:00,ARI,LV,Carson Beck,Fernando Mendoza,"[""QB change from last game (Kedon Slovis)""]",[],-2.46,0.4247,"[""ARI: QB change from last game (Kedon Slovis)"", ""ARI: starter has limited NFL history"", ""LV: starter has limited NFL history""]",2026-12-29T11:59-06:00,full,,
+2026_17_DET_CHI,2026,17,REG,2027-01-03T15:25:00-06:00,CHI,DET,Caleb Williams,Jared Goff,[],[],2.51,0.5769,[],2026-12-29T11:59-06:00,full,,
+2026_17_PHI_SF,2026,17,REG,2027-01-03T15:25:00-06:00,SF,PHI,Brock Purdy,Tanner McKee,[],"[""QB change from last game (Joe Milton III)""]",17.57,0.9125,"[""PHI: QB change from last game (Joe Milton III)""]",2026-12-29T11:59-06:00,full,,
+2026_17_DEN_NE,2026,17,REG,2027-01-03T19:20:00-06:00,NE,DEN,Drake Maye,Bo Nix,"[""Drake Maye was out last week \u2014 this week's injury report isn't out yet"", ""QB change from last game (Tommy DeVito)""]",[],1.21,0.5373,"[""NE: Drake Maye was out last week \u2014 this week's injury report isn't out yet"", ""NE: QB change from last game (Tommy DeVito)"", ""Toss-up""]",2026-12-29T11:59-06:00,full,,
+2026_17_HOU_GB,2026,17,REG,2027-01-04T19:15:00-06:00,GB,HOU,Jordan Love,C.J. Stroud,[],[],4.73,0.6423,[],2026-12-29T11:59-06:00,full,,
