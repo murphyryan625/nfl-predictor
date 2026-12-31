@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:59-06:00",
+ "generated_at": "2026-12-31T13:57-06:00",
  "season": 2026,
  "week": 17,
  "teams": {
@@ -178,10 +178,10 @@
    "home_qb_flags": [],
    "away_qb_flags": [],
    "pred_margin": 8.02,
-   "home_win_prob": 0.7321,
+   "home_win_prob": 0.732,
    "notes": [],
-   "predicted_at": "2026-12-29T11:59-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-31T13:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -197,11 +197,11 @@
    "away_qb": "Jayden Daniels",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": 8.03,
-   "home_win_prob": 0.7322,
+   "pred_margin": 8.02,
+   "home_win_prob": 0.732,
    "notes": [],
-   "predicted_at": "2026-12-29T11:59-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-31T13:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -217,11 +217,11 @@
    "away_qb": "Patrick Mahomes",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": -6.62,
-   "home_win_prob": 0.3046,
+   "pred_margin": -6.61,
+   "home_win_prob": 0.3049,
    "notes": [],
-   "predicted_at": "2026-12-29T11:59-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-31T13:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -237,13 +237,13 @@
    "away_qb": "Josh Allen",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": -15.58,
-   "home_win_prob": 0.1146,
+   "pred_margin": -15.57,
+   "home_win_prob": 0.1148,
    "notes": [
     "MIA: starter has limited NFL history"
    ],
-   "predicted_at": "2026-12-29T11:59-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-31T13:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -259,11 +259,11 @@
    "away_qb": "Anthony Richardson Sr.",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": 4.0,
-   "home_win_prob": 0.6212,
+   "pred_margin": 4.02,
+   "home_win_prob": 0.6219,
    "notes": [],
-   "predicted_at": "2026-12-29T11:59-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-31T13:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -279,11 +279,11 @@
    "away_qb": "Matthew Stafford",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": -3.66,
-   "home_win_prob": 0.3887,
+   "pred_margin": -3.67,
+   "home_win_prob": 0.3886,
    "notes": [],
-   "predicted_at": "2026-12-29T11:59-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-31T13:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -299,11 +299,11 @@
    "away_qb": "Kirk Cousins",
    "home_qb_flags": [],
    "away_qb_flags": [],
-   "pred_margin": -1.75,
-   "home_win_prob": 0.4462,
+   "pred_margin": -1.76,
+   "home_win_prob": 0.4461,
    "notes": [],
-   "predicted_at": "2026-12-29T11:59-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-31T13:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -316,21 +316,16 @@
    "home_team": "ATL",
    "away_team": "NO",
    "home_qb": "Daniel Jones",
-   "away_qb": "Tyler Shough",
+   "away_qb": "Spencer Rattler",
    "home_qb_flags": [],
-   "away_qb_flags": [
-    "Tyler Shough was out last week \u2014 this week's injury report isn't out yet",
-    "QB change from last game (Spencer Rattler)"
-   ],
-   "pred_margin": -0.99,
-   "home_win_prob": 0.4695,
+   "away_qb_flags": [],
+   "pred_margin": 0.96,
+   "home_win_prob": 0.5296,
    "notes": [
-    "NO: Tyler Shough was out last week \u2014 this week's injury report isn't out yet",
-    "NO: QB change from last game (Spencer Rattler)",
     "Toss-up"
    ],
-   "predicted_at": "2026-12-29T11:59-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-31T13:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -347,10 +342,10 @@
    "home_qb_flags": [],
    "away_qb_flags": [],
    "pred_margin": 3.96,
-   "home_win_prob": 0.6199,
+   "home_win_prob": 0.6201,
    "notes": [],
-   "predicted_at": "2026-12-29T11:59-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-31T13:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -368,15 +363,15 @@
    "away_qb_flags": [
     "QB change from last game (Will Howard)"
    ],
-   "pred_margin": -0.08,
-   "home_win_prob": 0.4976,
+   "pred_margin": -0.07,
+   "home_win_prob": 0.4978,
    "notes": [
     "PIT: QB change from last game (Will Howard)",
     "PIT: starter has limited NFL history",
     "Toss-up"
    ],
-   "predicted_at": "2026-12-29T11:59-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-31T13:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -395,8 +390,8 @@
    "pred_margin": -3.36,
    "home_win_prob": 0.3978,
    "notes": [],
-   "predicted_at": "2026-12-29T11:59-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-31T13:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -414,15 +409,15 @@
     "QB change from last game (Kedon Slovis)"
    ],
    "away_qb_flags": [],
-   "pred_margin": -2.46,
-   "home_win_prob": 0.4247,
+   "pred_margin": -2.47,
+   "home_win_prob": 0.4245,
    "notes": [
     "ARI: QB change from last game (Kedon Slovis)",
     "ARI: starter has limited NFL history",
     "LV: starter has limited NFL history"
    ],
-   "predicted_at": "2026-12-29T11:59-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-31T13:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -441,8 +436,8 @@
    "pred_margin": 2.51,
    "home_win_prob": 0.5769,
    "notes": [],
-   "predicted_at": "2026-12-29T11:59-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-31T13:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -461,12 +456,12 @@
     "QB change from last game (Joe Milton III)"
    ],
    "pred_margin": 17.57,
-   "home_win_prob": 0.9125,
+   "home_win_prob": 0.9124,
    "notes": [
     "PHI: QB change from last game (Joe Milton III)"
    ],
-   "predicted_at": "2026-12-29T11:59-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-31T13:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -481,19 +476,17 @@
    "home_qb": "Drake Maye",
    "away_qb": "Bo Nix",
    "home_qb_flags": [
-    "Drake Maye was out last week \u2014 this week's injury report isn't out yet",
     "QB change from last game (Tommy DeVito)"
    ],
    "away_qb_flags": [],
    "pred_margin": 1.21,
    "home_win_prob": 0.5373,
    "notes": [
-    "NE: Drake Maye was out last week \u2014 this week's injury report isn't out yet",
     "NE: QB change from last game (Tommy DeVito)",
     "Toss-up"
    ],
-   "predicted_at": "2026-12-29T11:59-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-31T13:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   },
@@ -510,10 +503,10 @@
    "home_qb_flags": [],
    "away_qb_flags": [],
    "pred_margin": 4.73,
-   "home_win_prob": 0.6423,
+   "home_win_prob": 0.6424,
    "notes": [],
-   "predicted_at": "2026-12-29T11:59-06:00",
-   "run": "full",
+   "predicted_at": "2026-12-31T13:57-06:00",
+   "run": "refresh",
    "home_score": null,
    "away_score": null
   }
