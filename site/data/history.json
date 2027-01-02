@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-31T19:27-06:00",
+ "generated_at": "2027-01-02T04:17-06:00",
  "summary": {
   "all": {
-   "games": 240,
-   "wins": 163,
+   "games": 241,
+   "wins": 164,
    "losses": 75,
-   "brier": 0.2074,
-   "spread_mae": 9.45
+   "brier": 0.2068,
+   "spread_mae": 9.41
   },
   "live_only": {
-   "games": 121,
-   "wins": 84,
+   "games": 122,
+   "wins": 85,
    "losses": 36,
-   "brier": 0.1964,
-   "spread_mae": 9.25
+   "brier": 0.1954,
+   "spread_mae": 9.18
   }
  },
  "weekly": [
@@ -192,9 +192,46 @@
    "spread_mae": 8.85,
    "running_brier": 0.2074,
    "live": true
+  },
+  {
+   "season": 2026,
+   "week": 17,
+   "games": 1,
+   "wins": 1,
+   "losses": 0,
+   "brier": 0.0718,
+   "spread_mae": 1.02,
+   "running_brier": 0.2068,
+   "live": true
   }
  ],
  "games": [
+  {
+   "game_id": "2026_17_BAL_CIN",
+   "season": 2026,
+   "week": 17,
+   "game_type": "REG",
+   "kickoff_ct": "2026-12-31T19:15:00-06:00",
+   "home_team": "CIN",
+   "away_team": "BAL",
+   "home_qb": "Joe Burrow",
+   "away_qb": "Jacoby Brissett",
+   "home_qb_flags": [],
+   "away_qb_flags": [],
+   "pred_margin": 8.02,
+   "home_win_prob": 0.732,
+   "notes": [],
+   "predicted_at": "2026-12-31T13:57-06:00",
+   "run": "refresh",
+   "home_score": 37.0,
+   "away_score": 30.0,
+   "margin": 7.0,
+   "pick": "CIN",
+   "pick_prob": 0.732,
+   "correct": 1.0,
+   "spread_error": 1.0199999999999996,
+   "brier": 0.07182400000000001
+  },
   {
    "game_id": "2026_16_HOU_PHI",
    "season": 2026,
